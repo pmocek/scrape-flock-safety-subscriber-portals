@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Fri Nov 27 2026
+Last updated: Sat Nov 28 2026
 
 Overview
 
@@ -30,13 +30,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,114,732
+1,136,250
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-308
+295
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,573
+10,540
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -56,8 +56,8 @@ Offense Types used for LPR searches in the last 30 days.
 Larceny/Theft Offenses
 Burglary/Breaking & Entering
 Motor Vehicle Theft/Stolen
-Drugs/Narcotics
 Hit and Run/Car Accident
+Drugs/Narcotics
 
 Sharing Network Data With
 
