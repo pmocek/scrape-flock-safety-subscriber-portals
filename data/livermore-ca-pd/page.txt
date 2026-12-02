@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Sat Nov 28 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -30,13 +30,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,136,250
+1,164,331
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-295
+275
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,540
+10,770
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -57,7 +57,7 @@ Larceny/Theft Offenses
 Burglary/Breaking & Entering
 Motor Vehicle Theft/Stolen
 Hit and Run/Car Accident
-Drugs/Narcotics
+Stolen Property Offenses
 
 Sharing Network Data With
 
@@ -331,7 +331,6 @@ San Rafael CA PD
 San Ramon CA PD
 Sand City CA PD
 Sanger CA PD
-Santa Ana CA PD
 Santa Barbara County CA SO
 Santa Clara CA PD
 Santa Clara County CA SO
@@ -389,7 +388,6 @@ West Covina CA PD
 West Sacramento CA PD
 West Valley Mission College Dist Campus (CA)
 Westminster CA PD
-Wheatland CA PD
 Whittier CA PD
 Williams CA PD
 Willits CA PD
