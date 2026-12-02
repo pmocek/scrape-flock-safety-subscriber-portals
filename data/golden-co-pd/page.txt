@@ -5,7 +5,7 @@ Visit Flock
 Golden CO PD
 Transparency Portal
 
-Last updated: Mon Nov 30 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -41,7 +41,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-24
+22
 
 Hotlists Alerted On
 
@@ -53,7 +53,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-374
+345
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -110,7 +110,6 @@ Grand Junction CO PD
 Greeley CO PD
 Hotchkiss CO PD
 Hudson CO PD
-Idaho Springs CO PD
 Jackson County CO SO
 Jefferson County Attorney's Office (CO)
 Jefferson County CO SO
@@ -201,7 +200,6 @@ Home Depot Corporation
 Hotchkiss CO PD
 Houston TX PD
 Hudson CO PD
-Idaho Springs CO PD
 Indiana Valley Public Improvement Corporation (CO)
 Jackson County CO SO
 Jasper County IN SO
