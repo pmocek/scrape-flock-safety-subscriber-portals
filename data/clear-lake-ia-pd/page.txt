@@ -5,7 +5,7 @@ Visit Flock
 Clear Lake IA PD
 Transparency Portal
 
-Last updated: Wed Nov 25 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -30,13 +30,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-64,295
+66,067
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-29
+28
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-400
+385
 
 Sharing Network Data With
 
@@ -158,6 +158,7 @@ Pottawattamie County IA SO
 Reedsburg WI PD
 Richland County WI SO
 Rome WI PD
+Saginaw MI PD
 Saint Croix Falls WI PD
 Sarpy County NE SO
 Sergeant Bluff IA PD

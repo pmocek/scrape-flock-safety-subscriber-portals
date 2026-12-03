@@ -5,7 +5,7 @@ Visit Flock
 Clearlake CA PD
 Transparency Portal
 
-Last updated: Tue Dec 01 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -30,7 +30,7 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-52,218
+51,837
 
 Number of Searches
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-580
+579
 
 Sharing Network Data With
 
@@ -87,6 +87,7 @@ El Cajon CA PD
 Fairfield CA PD
 Folsom CA PD
 Fort Bragg CA PD
+Fowler CA PD
 Fremont CA PD
 Galt CA PD
 Gilroy CA PD
@@ -128,6 +129,7 @@ Sonoma County CA SO
 St. Helena CA PD
 Suisun City CA PD
 Tracy CA PD
+Turlock CA PD
 Ukiah Fire CA FD
 Williams CA PD
 Willits CA PD
