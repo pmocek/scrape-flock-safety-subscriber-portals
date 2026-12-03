@@ -5,7 +5,7 @@ Visit Flock
 El Cajon CA PD
 Transparency Portal
 
-Last updated: Sun Nov 29 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -71,13 +71,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-797,740
+798,474
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-431
+445
 
 Hotlists Alerted On
 
@@ -89,7 +89,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-11,942
+11,484
 
 Sharing Network Data With
 
@@ -195,7 +195,6 @@ Citrus Heights CA PD
 City of Agoura Hills CA (LASD)
 City of Commerce CA (LASD)
 City of Compton CA (LASD)
-City of Diamond Bar CA (LASD)
 City of Duarte CA (LASD)
 City of Hawaiian Gardens CA (LASD)
 City of Lemoore CA
@@ -335,7 +334,6 @@ Hermosa Beach PD CA
 Highland Heights KY PD
 Hillsborough CA PD
 Hillsborough County FL SO
-Hollister CA PD
 Holmes County FL SO
 Hope Mills NC PD
 Hopkins MN PD
@@ -603,7 +601,6 @@ San Pablo CA PD
 San Pasqual CA PD
 Sand City CA PD
 Sanger CA PD
-Santa Ana CA PD
 Santa Barbara County CA SO
 Santa Barbara County District Attorney CA
 Santa Clara CA PD
@@ -713,7 +710,6 @@ West Terre Haute IN PD
 West Valley Mission College Dist Campus (CA)
 Westminster CA PD
 Westmorland CA PD
-Wheatland CA PD
 Whittier CA PD
 Wichita Falls TX PD
 Wichita KS PD
