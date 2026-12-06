@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Fri Dec 04 2026
+Last updated: Sat Dec 05 2026
 
 Overview
 
@@ -17,13 +17,13 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-3,477 alerts
+3,502 alerts
 California SVS - Stolen Plate
-3,411
+3,440
 California SVS - Stolen Vehicle
-61
+59
 California SVS - Felony Vehicles
-5
+3
 
 Data Retention
 
@@ -41,13 +41,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,148,432
+1,147,211
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-302
+304
 
 Hotlists Alerted On
 
@@ -59,7 +59,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-11,051
+11,025
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -67,8 +67,8 @@ Offense Types used for LPR searches in the last 30 days.
 Larceny/Theft Offenses
 Burglary/Breaking & Entering
 Motor Vehicle Theft/Stolen
+Sex Offenses
 Hit and Run/Car Accident
-Stolen Property Offenses
 
 Sharing Network Data With
 
@@ -81,7 +81,6 @@ Alhambra CA PD
 Amador County CA Sheriff's Office
 Anaheim CA PD
 Anderson CA PD
-Angels Camp CA PD
 Antioch CA PD
 Arcadia CA PD
 Arvin CA PD
@@ -417,7 +416,6 @@ Alhambra CA PD
 Amador County CA Sheriff's Office
 Anaheim CA PD
 Anderson CA PD
-Angels Camp CA PD
 Antioch CA PD
 Atherton CA PD
 Atwater CA PD
