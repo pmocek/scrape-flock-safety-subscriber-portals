@@ -5,7 +5,7 @@ Visit Flock
 Rockingham County VA SO
 Transparency Portal
 
-Last updated: Thu Nov 26 2026
+Last updated: Sat Dec 05 2026
 
 Overview
 
@@ -36,13 +36,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-126,701
+123,938
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-42
+44
 
 Hotlists Alerted On
 
@@ -54,7 +54,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-9
+3
 
 Sharing Network Data With
 
