@@ -5,7 +5,7 @@ Visit Flock
 St. Peters MO PD
 Transparency Portal
 
-Last updated: Sat Dec 05 2026
+Last updated: Sun Dec 06 2026
 
 Overview
 
@@ -17,17 +17,17 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-988 alerts
+979 alerts
 NCIC - Protection Order
-787
+785
 NCIC - Sex Offender
-143
+139
 NCIC - Stolen Plate
-28
+27
 NCIC - Stolen Vehicle
-19
+16
 NCIC - Warrants
-6
+7
 NCIC - Missing Person
 5
 
@@ -47,7 +47,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-399,131
+398,477
 
 Number of Searches
 
@@ -65,7 +65,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,931
+3,921
 
 Sharing Network Data With
 
