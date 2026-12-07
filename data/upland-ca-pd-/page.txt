@@ -6,7 +6,7 @@ Visit Flock
 Upland CA PD
 Transparency Portal
 
-Last updated: Tue Nov 17 2026
+Last updated: Mon Dec 07 2026
 
 Overview
 
@@ -31,13 +31,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-525,801
+550,911
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-377
+327
 
 Hotlists Alerted On
 
@@ -49,7 +49,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-2,119
+3,188
 
 Sharing Network Data With
 
@@ -60,7 +60,6 @@ Alhambra CA PD
 Amador County CA Sheriff's Office
 Anaheim CA PD
 Anderson CA PD
-Angels Camp CA PD
 Antioch CA PD
 Arcadia CA PD
 Atherton CA PD
@@ -104,7 +103,6 @@ Citrus Heights CA PD
 City of Agoura Hills CA (LASD)
 City of Commerce CA (LASD)
 City of Compton CA (LASD)
-City of Diamond Bar CA (LASD)
 City of Duarte CA (LASD)
 City of Hawaiian Gardens CA (LASD)
 City of Lemoore CA
@@ -177,7 +175,6 @@ Hemet CA PD
 Hercules CA PD
 Hermosa Beach PD CA
 Hillsborough CA PD
-Hollister CA PD
 Humboldt County CA SO
 Huntington Beach CA PD
 Imperial City CA PD
@@ -282,7 +279,6 @@ Sacramento County Parks Department CA
 Salinas CA PD
 San Benito County SO CA
 San Bernardino CA PD
-San Bernardino Community College CA PD
 San Bernardino County CA FD
 San Bernardino County CA Human Services [Law Enforcement]
 San Bernardino County CA SD
@@ -309,7 +305,6 @@ San Pasqual CA PD
 San Ramon CA PD
 Sand City CA PD
 Sanger CA PD
-Santa Ana CA PD
 Santa Barbara County CA SO
 Santa Barbara County District Attorney CA
 Santa Clara CA PD
@@ -344,7 +339,6 @@ Turlock CA PD
 Tustin CA PD
 UC Irvine Campus PD CA
 Ukiah CA PD
-Ukiah Fire CA FD
 Union City CA PD
 Union Pacific - CA
 University of CA - Santa Barbara CA PD
@@ -361,7 +355,6 @@ West Sacramento CA PD
 West Valley Mission College Dist Campus (CA)
 Westminster CA PD
 Westmorland CA PD
-Wheatland CA PD
 Whittier CA PD
 Williams CA PD
 Willits CA PD
