@@ -11,3 +11,4 @@
 {"ts": "2026-11-09T13:15:29.374296+00:00", "error": "Cloudflare", "consecutive_blocks": 11, "backoff_hours": 1, "retry_after": "2026-11-09T14:15:29.374296+00:00"}
 {"ts": "2026-11-28T13:26:42.098821+00:00", "error": "Cloudflare", "consecutive_blocks": 12, "backoff_hours": 1, "retry_after": "2026-11-28T14:26:42.098821+00:00"}
 {"ts": "2026-11-29T13:41:39.006348+00:00", "error": "Cloudflare", "consecutive_blocks": 13, "backoff_hours": 1, "retry_after": "2026-11-29T14:41:39.006348+00:00"}
+{"ts": "2026-12-08T13:29:09.523134+00:00", "error": "Cloudflare", "consecutive_blocks": 14, "backoff_hours": 1, "retry_after": "2026-12-08T14:29:09.523134+00:00"}
