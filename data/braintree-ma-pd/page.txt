@@ -5,7 +5,7 @@ Visit Flock
 Braintree MA PD
 Transparency Portal
 
-Last updated: Sat Dec 05 2026
+Last updated: Mon Dec 07 2026
 
 Overview
 
@@ -98,11 +98,11 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-465 alerts
+459 alerts
 NCIC - Stolen Plate
-255
+248
 NCIC - Sex Offender
-115
+117
 NCIC - Stolen Vehicle
 73
 NCIC - Gang or Suspected Terrorist
@@ -110,7 +110,7 @@ NCIC - Gang or Suspected Terrorist
 NCIC - Missing Person
 7
 NCIC - CPIC Data Records
-4
+3
 NCIC - Violent Person
 2
 NCIC - Warrants
@@ -138,7 +138,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-200
+203
 
 Sharing Network Data With
 
