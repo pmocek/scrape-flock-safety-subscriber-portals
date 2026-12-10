@@ -5,7 +5,7 @@ Visit Flock
 Golden CO PD
 Transparency Portal
 
-Last updated: Sun Dec 06 2026
+Last updated: Wed Dec 09 2026
 
 Overview
 
@@ -29,19 +29,19 @@ Total Cameras
 
 Number of LPR and other cameras.
 
-10
+5
 
 LPR Cameras
 
 Number of LPR cameras only.
 
-10
+5
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-7
+3
 
 Hotlists Alerted On
 
@@ -53,15 +53,12 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-232
+177
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
-Burglary/Breaking & Entering
-Drugs/Narcotics
-Wanted Person (Arrest Warrant/Fugitive)
 Assault/Battery Offenses (Domestic)
 
 Sharing Network Data With
