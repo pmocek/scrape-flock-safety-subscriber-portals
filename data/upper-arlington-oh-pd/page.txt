@@ -5,7 +5,7 @@ Visit Flock
 Upper Arlington OH PD
 Transparency Portal
 
-Last updated: Tue Dec 08 2026
+Last updated: Thu Dec 10 2026
 
 Overview
 
@@ -32,13 +32,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-362,606
+597,246
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-32
+31
 
 Hotlists Alerted On
 
@@ -50,7 +50,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-167
+168
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.

@@ -6,7 +6,7 @@ Visit Flock
 Upland CA PD
 Transparency Portal
 
-Last updated: Mon Dec 07 2026
+Last updated: Wed Dec 09 2026
 
 Overview
 
@@ -31,13 +31,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-550,911
+550,634
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-327
+326
 
 Hotlists Alerted On
 
@@ -49,7 +49,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,188
+3,240
 
 Sharing Network Data With
 
@@ -154,7 +154,6 @@ Escondido CA PD
 Fairfield CA PD
 Folsom CA PD
 Fontana CA PD
-Foothill-DeAnza CA PD
 Fort Bragg CA PD
 Fountain Valley CA PD
 Fowler CA PD
