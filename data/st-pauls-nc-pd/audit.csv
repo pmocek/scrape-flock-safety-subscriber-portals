@@ -1,4 +1,8 @@
 id,userId,searchDate,networkCount,reason
+a7f93e83-3b9a-4c2c-9667-e1876e46ab8f,***,2026-12-10T12:41:58.015Z,539,STOLEN VEHICLE
+bb8b98bd-c219-42fa-84a7-3775409a1214,***,2026-12-10T11:43:38.003Z,1,
+9b9dbfa8-79e7-4f1f-90cd-a0ca5fc5b501,***,2026-12-10T08:02:30.511Z,172,
+04b381f2-760d-4ea2-9415-7c246d939bac,***,2026-12-08T19:05:24.438Z,1,investigation
 3b0530a6-c423-4059-a563-1029539defcf,***,2026-12-07T23:28:25.229Z,1,investigation
 3585749c-250f-4ffc-adf8-e941f6a00a6a,***,2026-12-07T22:21:13.870Z,1,investigation
 f507983d-48ee-4b7e-b9e9-65b5e0fe58ca,***,2026-12-07T21:14:42.816Z,1,investigation
