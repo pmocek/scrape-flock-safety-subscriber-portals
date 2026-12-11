@@ -5,7 +5,7 @@ Visit Flock
 Rockingham County VA SO
 Transparency Portal
 
-Last updated: Tue Dec 08 2026
+Last updated: Thu Dec 10 2026
 
 Overview
 
@@ -36,13 +36,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-123,770
+129,596
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-44
+53
 
 Hotlists Alerted On
 
@@ -81,6 +81,7 @@ King and Queen County VA SO
 King George County VA SO
 Leesburg VA PD
 Loudoun County VA SO
+Lunenburg County VA SO
 Mathews County VA SO
 Middlesex County SO VA
 New Kent County VA SO
