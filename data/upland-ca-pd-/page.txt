@@ -6,7 +6,7 @@ Visit Flock
 Upland CA PD
 Transparency Portal
 
-Last updated: Wed Dec 09 2026
+Last updated: Thu Dec 10 2026
 
 Overview
 
@@ -31,13 +31,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-550,634
+721,823
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-326
+350
 
 Hotlists Alerted On
 
