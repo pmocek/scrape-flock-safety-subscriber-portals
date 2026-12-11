@@ -5,7 +5,7 @@ Visit Flock
 Gluckstadt MS PD
 Transparency Portal
 
-Last updated: Thu Dec 10 2026
+Last updated: Fri Dec 11 2026
 
 Overview
 
@@ -36,7 +36,7 @@ kerry minninger
 
 Total user search sessions over the last 30 days.
 
-90
+86
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,393
+3,376
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -57,7 +57,7 @@ Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
 Hit and Run/Car Accident
 City Planning/Traffic Analysis
-Welfare Check
+Traffic Infraction
 
 Sharing Network Data With
 
