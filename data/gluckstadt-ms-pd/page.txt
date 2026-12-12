@@ -5,7 +5,7 @@ Visit Flock
 Gluckstadt MS PD
 Transparency Portal
 
-Last updated: Fri Dec 11 2026
+Last updated: Sat Dec 12 2026
 
 Overview
 
@@ -36,7 +36,7 @@ kerry minninger
 
 Total user search sessions over the last 30 days.
 
-86
+85
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,376
+3,401
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -56,8 +56,8 @@ Offense Types used for LPR searches in the last 30 days.
 Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
 Hit and Run/Car Accident
-City Planning/Traffic Analysis
 Traffic Infraction
+City Planning/Traffic Analysis
 
 Sharing Network Data With
 
@@ -1423,7 +1423,6 @@ Vandalia IL PD
 Vandalia OH PD
 Vanderburgh County IN SO
 Vermilion Parish LA SO
-Vermillion County IN SO
 Vernon County WI SO
 Vernon Parish LA SO
 Vestavia Hills AL PD
@@ -1723,6 +1722,7 @@ Cherokee County AL SO
 Cherokee County GA SO
 Chesterfield Twp MI PD
 Cheyenne WY PD
+Chilton County AL SO
 Christian County MO SO
 Cicero IN PD
 City of Oak Ridge North TX PD
