@@ -5,7 +5,7 @@ Visit Flock
 Rockford Dept of Public Safety MI
 Transparency Portal
 
-Last updated: Wed Nov 18 2026
+Last updated: Sun Dec 13 2026
 
 Overview
 
@@ -13,46 +13,47 @@ Rockford Dept of Public Safety MI uses Flock Safety technology to capture object
 
 Community Impact
 In the Michigan News
-MANCELONA, MI
-6/1/2026
+WEST BLOOMFIELD, MI
+11/24/2026
 
-SEXUAL ASSAULT
+FIREARMS VIOLATION
 
-Flock LPR Helps Michigan Deputies Arrest Sexual Assault Suspect in 12 Hours
+Flock LPR Helps Identify Two Suspects After Gunfire in West Bloomfield
 LPR
 Read full story
-CLINTON TOWNSHIP, MI
-5/28/2026
+CHESTERFIELD TOWNSHIP, MI
+11/14/2026
 
-STOLEN VEHICLE RECOVERY
+ARMED ROBBERY
 
-Flock LPR Helps Recover Stolen U-Haul in Clinton Township, MI
+Flock Camera Helps Locate Vape Shop Robbery Suspect in Chesterfield, MI
 LPR
 Read full story
-JACKSON, MI
-5/25/2026
+FENTON, MI
+10/30/2026
 
-STOLEN VEHICLE RECOVERY
+MISSING PERSON
 
-Flock LPR Helps Deputies Recover Stolen Vehicles and Handgun in Jackson, MI
+Flock Camera Captures Vehicle of Missing Fenton Woman Later Found Safe
 LPR
 Read full story
-SILVER CREEK TOWNSHIP, MI
-5/21/2026
+NEW BALTIMORE, MI
+10/28/2026
 
-HIT-AND-RUN
+VANDALISM / PROPERTY CRIME
 
-Flock LPR Helps Identify Suspect in Fatal Michigan Hit-and-Run
+Flock Camera Helps Identify Vehicle in New Baltimore Michigan Window Shootings
 LPR
 Read full story
-ORION TOWNSHIP, MI
-5/19/2026
+CHESTERFIELD TOWNSHIP, MI
+10/28/2026
 
-CARJACKING
+VANDALISM / PROPERTY CRIME
 
-Flock LPR Helps Track Carjacking Suspect to Arrest in Michigan
+Flock Camera Helps Identify Pellet Gun Vandalism Suspects in Macomb County
 LPR
 Read full story
+See more solved stories
 Data & Usage Summary
 
 Data Retention
@@ -71,13 +72,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-91,581
+156,629
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-5
+22
 
 Hotlists Alerted On
 
@@ -89,14 +90,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-63
+92
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
+Larceny/Theft Offenses
+Destruction/Damage/Vandalism of Property
+Assault/Battery Offenses (Domestic)
 Financial Crime (Embezzlement/Fraud)
-Protective/Protection Order
-Hit and Run/Car Accident
+Juvenile Delinquency
 
 Sharing Network Data With
 
@@ -205,7 +208,6 @@ Lapeer City MI PD
 Lenawee County MI SO
 Ligonier IN PD
 Lincoln Park MI PD
-Little Traverse Bay Band of Odawa Indians MI PD
 Livingston County MI SO
 Lowell MI PD
 Macomb County MI SO
@@ -237,6 +239,7 @@ Muskegon Township MI PD (Muskegon County)
 Napoleon Twp MI PD
 Nappanee IN PD
 New Baltimore MI PD
+Niles MI PD
 North Muskegon MI PD
 Northville Twp MI PD
 Norton Shores MI PD
@@ -355,7 +358,6 @@ Charlotte MI PD
 Cheatham County TN SO
 Chesterfield Twp MI PD
 Clawson MI PD
-Clearwater FL PD
 Clinton Township MI PD
 Clio MI PD
 Cobb County GA PD
@@ -386,7 +388,6 @@ Farmington MI DPS
 Fenton MI PD
 Flint MI PD
 Flint Township MI PD
-Florence Co. WI SO
 Florissant MO PD
 Flushing City MI PD
 Forest Park OH PD
@@ -402,6 +403,7 @@ Gary IN PD
 Gas City IN PD
 Genesee County MI SO
 Gogebic County MI SO
+Goodlettsville TN PD
 Goshen IN PD
 Grand Beach/Michiana MI PD
 Grand Blanc Twp MI PD
@@ -513,6 +515,7 @@ Northville Twp MI PD
 Norton Shores MI PD
 Nottawaseppi Huron Band of the Potawatomi Tribal Police MI
 Novi MI PD
+Oak Creek WI PD
 Oak Lawn IL PD
 Oakland County MI SO
 Ogle County IL SO
@@ -559,6 +562,7 @@ Shorewood IL PD
 Sikeston MO DPS
 Slinger WI PD
 South Bend IN PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Spring Arbor MI PD
 Springdale OH PD

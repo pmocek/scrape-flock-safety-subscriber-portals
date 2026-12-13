@@ -1,4 +1,26 @@
 id,userId,searchDate,networkCount,offenseType
+d365023f-65c2-4f8f-9106-b1841eaa3c8c,***,2026-12-08T12:33:48.467Z,4,Larceny/Theft Offenses
+2ab7fa2e-0869-4951-b3c3-85db6bd635b9,***,2026-12-07T07:13:02.763Z,3,Juvenile Delinquency
+6481525c-e3c4-4d0d-8921-5eeb3735e809,***,2026-12-07T05:28:01.997Z,1,Juvenile Delinquency
+1b9e552c-f3f4-48a0-b56b-be0b3c36b45b,***,2026-12-06T00:15:12.055Z,1,Assault/Battery Offenses (Domestic)
+06ff3753-64a0-41cf-86f3-36cc3e44e430,***,2026-12-04T23:26:52.592Z,1,Larceny/Theft Offenses
+82938a02-5163-455a-b5c2-f43daa829573,***,2026-12-04T23:26:34.837Z,1,Larceny/Theft Offenses
+4ea182fa-e1e5-4440-b314-85354d82a8b2,***,2026-12-04T23:03:36.182Z,2,Larceny/Theft Offenses
+7ec21d97-6452-4df6-872e-fbd8a0284b4c,***,2026-12-03T19:16:16.391Z,3,Larceny/Theft Offenses
+9de4c5f5-3d40-41fc-b4ce-bda745f7a0b9,***,2026-12-03T18:37:59.816Z,3,Larceny/Theft Offenses
+e5844269-e304-4fcc-9ace-6aa64a62a105,***,2026-12-03T18:00:01.398Z,1,Larceny/Theft Offenses
+91c81b64-61df-4fc3-adc2-e4858f864e15,***,2026-12-03T17:59:51.427Z,1,Larceny/Theft Offenses
+5dc34120-fffd-4c17-b477-2eed6d8f9c8c,***,2026-12-03T17:48:22.639Z,3,Larceny/Theft Offenses
+6a234715-3ae9-4c57-bab2-45b6fcc82934,***,2026-12-02T21:24:09.142Z,2,Larceny/Theft Offenses
+588a4c48-e5a0-47fc-a355-953318532562,***,2026-11-29T18:32:42.176Z,2,Larceny/Theft Offenses
+da4dac18-26dc-4e6d-bc05-162eff113779,***,2026-11-26T06:11:46.582Z,3,Destruction/Damage/Vandalism of Property
+2d8e190f-cc41-4d25-8285-d9d8eb39b6f8,***,2026-11-25T20:31:51.621Z,112,Financial Crime (Embezzlement/Fraud)
+26a108c2-96a8-4fba-9941-5a50af78eaa5,***,2026-11-24T01:16:39.553Z,2,Larceny/Theft Offenses
+ff62672d-98c9-408a-92d3-fa744c2bef83,***,2026-11-24T00:42:56.031Z,3,Larceny/Theft Offenses
+38c91b59-a804-49b1-a744-5c797c5589c8,***,2026-11-24T00:05:14.008Z,2,Larceny/Theft Offenses
+1f83f9d3-907c-47a2-90be-8bd3895d075f,***,2026-11-23T23:45:19.277Z,2,Larceny/Theft Offenses
+eedac523-885a-4954-a0a5-e2d3f93668d4,***,2026-11-22T16:09:34.624Z,1,Larceny/Theft Offenses
+d5a5313f-41c5-46af-93bd-d0c41f3595b8,***,2026-11-22T15:49:14.135Z,1,Larceny/Theft Offenses
 5169fcba-4629-4238-bf46-ddfab1d73796,***,2026-11-12T02:47:23.392Z,1,Protective/Protection Order
 a3eddb66-c45e-4ba4-b2cc-040a03aa137d,***,2026-11-12T01:24:35.331Z,137,Protective/Protection Order
 c85034f0-af5b-42a8-9cd7-ad8261553bec,***,2026-11-06T06:39:37.136Z,1,Financial Crime (Embezzlement/Fraud)
