@@ -5,7 +5,7 @@ Visit Flock
 Livingston CA PD
 Transparency Portal
 
-Last updated: Sun Dec 06 2026
+Last updated: Sun Dec 13 2026
 
 Overview
 
@@ -30,13 +30,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-115,550
+197,864
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-32
+30
 
 Hotlists Alerted On
 
@@ -48,7 +48,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-680
+692
 
 Sharing Network Data With
 
@@ -151,7 +151,6 @@ East Bay Parks CA PD
 East Palo Alto CA PD
 El Cajon CA PD
 El Monte CA PD
-Emeryville CA PD
 Escalon CA PD
 Escondido CA PD
 Fairfield CA PD
@@ -171,7 +170,6 @@ Gustine PD CA
 Hanford CA PD
 Hayward CA PD
 Hemet CA PD
-Hollister CA PD
 Imperial City CA PD
 Lathrop CA PD
 Lincoln CA PD
@@ -226,7 +224,6 @@ Union City CA PD
 Visalia CA PD
 West Covina CA PD
 West Sacramento CA PD
-Westminster CA PD
 Woodlake CA PD
 Woodland CA PD
 Yolo County CA SO

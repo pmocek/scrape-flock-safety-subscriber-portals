@@ -1,4 +1,8 @@
 id,userId,searchDate,networkCount,reason
+855c655d-cd2d-4c53-af69-af39a381f775,***,2026-12-12T22:19:03.026Z,1,suspect vehicle id
+3fdfc0ec-a555-4305-b253-7b2a52efac34,***,2026-12-12T11:05:45.967Z,1,investigation
+46f7e5b1-9b4a-47de-812d-e81be335e2f4,***,2026-12-11T13:38:41.855Z,1,investigations
+af3792e0-2781-42c9-b6eb-98f60c60cbc2,***,2026-12-11T13:30:13.244Z,1,investigation
 ddbb50ea-c111-4e8f-91e8-9c39c00274b0,***,2026-12-04T20:53:22.600Z,1,Investigation
 21ae5761-9b68-44ac-8d6c-715e4c228de5,***,2026-12-03T18:19:50.229Z,1,Investigation
 75dd2a9b-1401-41c3-a23e-30dd014886f6,***,2026-12-03T03:33:50.647Z,7,Investigation
