@@ -5,7 +5,7 @@ Visit Flock
 Golf Manor OH PD
 Transparency Portal
 
-Last updated: Sat Nov 07 2026
+Last updated: Sat Dec 12 2026
 
 Overview
 
@@ -13,58 +13,55 @@ Golf Manor OH PD uses Flock Safety technology to capture objective evidence with
 
 Community Impact
 In the Ohio News
-HARRISON, OH
-6/22/2026
+HUBER HEIGHTS, OH
+11/19/2026
 
-HIT-AND-RUN
+MISSING PERSON
 
-Flock Camera Footage Helps Solve Fatal Hit-and-Run in Harrison, Ohio
-VIDEO
-Read full story
-SPRINGDALE, OH
-6/11/2026
-
-ARMED ROBBERY
-
-Flock LPR Helps Officers Arrest Three After Armed Robbery Spree in Ohio
+Flock LPR Helps Locate Missing Woman in 25 Minutes in Huber Heights
 LPR
 Read full story
-BEDFORD HEIGHTS, OH
-5/13/2026
+WESTLAKE, OH
+11/18/2026
 
-HIT-AND-RUN
+DRUG TRAFFICKING / POSSESSION
 
-License Plate Readers Help Solve Fatal Hit-and-Run in Ohio
+Flock LPR Helps Locate Stolen Vehicle, Leading to Westlake Arrests
 LPR
 Read full story
-CHILLICOTHE, OH
-5/3/2026
-
-FUGITIVE / WARRANT APPREHENSION
-
-Flock LPR Alert Leads to Warrant Arrest in Under One Hour in Chillicothe
-LPR
-Read full story
-PARMA, OH
-5/2/2026
+FRANKLIN, OH
+11/16/2026
 
 STOLEN VEHICLE RECOVERY
 
-Flock Camera Alert Leads to Stolen Vehicle Recovery in Parma, OH
+Flock LPR Alert Helps Franklin Police Stop Stolen Vehicle
 LPR
 Read full story
+WESTLAKE, OH
+11/13/2026
+
+ARMED ROBBERY
+
+Flock LPR Cameras Help Identify Suspect Vehicle in Westlake, OH Robbery
+LPR
+Read full story
+GREENFIELD, OH
+11/13/2026
+
+VEHICLE PURSUIT
+
+Flock LPR Alert Leads to Pursuit and Arrest of Wanted Driver in Greenfield
+LPR
+Read full story
+See more solved stories
 Data & Usage Summary
 Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-337 alerts
+263 alerts
 NCIC - Protection Order
-311
-NCIC - Warrants
-15
-NCIC - Sex Offender
-11
+263
 
 Data Retention
 
@@ -88,13 +85,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-31,966
+36,895
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-7
+12
 
 Hotlists Alerted On
 
@@ -106,14 +103,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-582
+347
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Homicide/Death Investigation
-Obstructing the Police (Fleeing/Eluding)
-Wanted Person (Arrest Warrant/Fugitive)
+Weapons Offense (Guns/Shots Fired)
+Burglary/Breaking & Entering
+Motor Vehicle Theft/Stolen
+Robbery
+Welfare Check
 
 Sharing Network Data With
 
@@ -122,8 +121,6 @@ Organizations granted access to Golf Manor OH PD data.
 Germantown OH PD
 Meade County SO KY
 Mercer County MO SO
-[Federal] Federal Bureau of Investigation (FBI)
-[Federal] US Postal Inspection Service
 18th Judicial District Drug Task Force - TN PD
 Abbeville SC PD
 Abbotsford WI PD
@@ -181,7 +178,6 @@ Antioch IL PD
 Antrim County SO MI
 Apex NC PD
 App State University NC PD
-AR - Alma PD
 AR - Harrisburg PD
 Arcanum OH PD
 Archbold OH PD
@@ -217,6 +213,7 @@ Austin County TX SO
 Avery County NC SO
 Avon IN PD
 Avon Lake OH PD
+Bainbridge Township OH PD
 Baldwin GA PD
 Ballard County KY SO
 Barberton OH PD
@@ -401,7 +398,6 @@ Caswell County NC SO
 Catawba County NC SO
 Catawba Island Township PD (Ottawa County) OH PD
 Cedar Bluff VA PD
-Cedar County IA SO
 Cedar Rapids IA PD
 Cedartown GA PD
 Centerville IN PD
@@ -444,7 +440,6 @@ Chippewa PA PD
 Christian County MO SO
 Cincinnati OH PD
 City of Delavan WI PD
-City of Glenview Hills KY
 City of Sierra Vista AZ
 City of Washington PA PD
 City of Waverly PD MO
@@ -471,7 +466,6 @@ Cleveland County NC SO
 Cleveland Heights OH PD
 Cleveland Metro Parks OH PD
 Cleveland OH Division of Police
-Cleveland OH Metropolitan Schools Police Department
 Cleveland TN PD
 Clinton County IA SO
 Clinton County MI SO
@@ -683,7 +677,6 @@ Evendale OH PD
 Fairborn OH PD
 Fairburn GA PD
 Fairfax County VA PD
-Fairfax OH PD
 Fairfield CA PD
 Fairfield County SC SO
 Fairfield PD - OH
@@ -728,6 +721,7 @@ Floyd County GA PD
 Floyd County IN SO
 Flushing City MI PD
 Foley AL PD
+Fontana CA PD
 Forest City NC PD
 Forest County WI SO
 Forest Heights MD PD
@@ -838,7 +832,7 @@ Graves County KY SO
 Gray GA PD
 Grayslake IL PD
 Grayson County VA SO
-Great Parks of Hamilton County OH PD
+Great Parks of Hamilton County OH
 Greater Cleveland Regional Transit Authority OH PD
 Green Lake County WI SO
 Green Springs OH PD
@@ -881,7 +875,6 @@ Gwinnett County School PD
 Habersham County GA SO
 Hackleburg AL PD
 Halifax County NC SO
-Halifax County VA SO
 Hall County GA SO
 Halls TN PD
 Hamblen County TN SO
@@ -895,7 +888,6 @@ Hampton University VA Campus PD
 Hamtramck MI PD
 Hancock County GA SO
 Hancock County IN SO
-Hancock MD PD
 Hannibal MO PD
 Hanover Park IL PD
 Hanover Twp PA PD
@@ -975,7 +967,6 @@ Holmen WI PD
 Holmes County SO OH
 Homecroft IN PD
 Homer Village NY PD
-Homestead PA PD
 Homewood AL PD
 Hoopeston IL PD
 Hope Mills NC PD
@@ -992,7 +983,6 @@ Humble ISD PD TX
 Huntersville PD NC
 Hunting Valley OH PD
 Huntingburg IN PD
-Huntington County IN SO
 Huntington IN PD
 Huntley IL PD
 Huntsville Airport AL PD
@@ -1167,7 +1157,6 @@ Lapel IN PD
 Laporte County IN SO
 Las Vegas NM PD
 LaSalle Co. IL SO - New
-Lathrup Village MI PD
 Lauderdale County AL SO
 Lauderdale County TN SO
 Laurel DE PD
@@ -1487,6 +1476,7 @@ Muncie IN PD
 Mundelein IL PD
 Munford AL PD
 Murfreesboro TN PD
+Murphysboro IL PD
 Murray County GA SO
 Muscle Shoals AL PD
 Muscoda WI PD
@@ -1523,7 +1513,6 @@ New Hanover County NC SO
 New Haven IN PD
 New Kent County VA SO
 New Knoxville OH PD
-New London OH PD
 New Madrid County MO SO
 New Paris OH PD
 New Richmond OH PD
@@ -1556,7 +1545,6 @@ North Chicago IL PD
 North College Hill OH PD
 North County Cooperative MO PD
 North Londonderry Township PA PD
-North Manchester IN PD
 North Missouri Drug Task Force MO
 North MO DTF Brookfield MO PD
 North Myrtle Beach SC PD
@@ -1602,7 +1590,6 @@ Ogle County IL SO
 Oglesby IL PD
 Oglethorpe County GA SO
 Oglethorpe GA PD
-OH - Blanchester PD
 OH - Bridgeport PD
 OH - Butler County SO
 OH - Chillicothe PD
@@ -1863,7 +1850,6 @@ Rossville IL PD
 Roswell GA PD
 Round Lake Park IL PD
 Round Rock TX PD
-Rowan County NC SO
 Rowan University NJ PD
 Roxboro NC PD
 Royal Oak MI PD
@@ -1892,14 +1878,12 @@ Sandusky OH PD
 Sandy Springs GA PD
 Sanford NC PD
 Sangamon County IL SO
-Santa Ana CA PD
 Santa Claus IN PD
 Santa Rosa County FL SO
 Sarasota FL PD
 Sardis City AL PD
 Sarpy County NE SO
 Sauk County WI SO
-Sauk Prairie WI PD
 Sauk Village IL PD
 Savannah TN PD
 SC - Columbia Metropolitan Airport PD
@@ -1925,6 +1909,7 @@ Seminole County FL SO
 SEMO Drug Task Force MO
 Seneca SC PD
 Senoia GA PD
+Seven Hills OH PD
 Sevier County TN SO
 Sevierville TN PD
 Seville OH PD
@@ -1932,6 +1917,7 @@ Seward County NE SO
 Seymour IN PD
 Shaker Heights OH PD
 Sharonville OH PD
+Shawano WI PD
 Shawnee KS PD
 Sheboygan WI PD
 Sheffield Lake OH PD
@@ -2074,12 +2060,14 @@ Sylvania Township OH PD
 Talladega County AL SO
 Tallmadge OH PD
 Tampa FL PD
+Tarboro NC PD
 Tarpon Springs FL PD
 Taylor County GA SO
 Taylor MI PD
 Taylorsville KY PD
 Taylorsville NC PD
 Tazewell County IL SO
+Tazewell TN PD
 Tell City IN PD
 Temple GA PD
 Temple University Campus PA PD
@@ -2179,7 +2167,6 @@ Vance County NC SO
 Vandalia IL PD
 Vandalia OH PD
 Vanderburgh County IN SO
-Vermillion County IN SO
 Vernon County WI SO
 Vernon Parish LA SO
 Vero Beach FL PD
@@ -2245,7 +2232,6 @@ Washington County WI SO
 Washington IA PD
 Washington IL PD
 Washington MO PD
-Washington Township PD OH
 Washoe County NV SO
 Watauga County NC SO
 Waterford Township MI PD
@@ -2426,7 +2412,6 @@ Anderson SC PD
 Angleton PD TX
 Anniston AL PD
 Antrim County SO MI
-Apex NC PD
 AR - Harrisburg PD
 Arcanum OH PD
 Archbold OH PD
@@ -2595,7 +2580,6 @@ Carter County TN SO
 Cartersville GA PD
 Carterville IL PD
 Cary IL PD
-Casey IL PD
 Cass County IN SO
 Cass County MI SO
 Castle Hills TX PD
@@ -2604,7 +2588,6 @@ Castroville TX PD
 Caswell County NC SO
 Catawba Island Township PD (Ottawa County) OH PD
 Catawba Nation Tribal SC PD
-Cedar County IA SO
 Cedar Lake IN PD
 Cedar Rapids IA PD
 Cedartown GA PD
@@ -2628,11 +2611,11 @@ Cherokee County AL SO
 Cherokee County GA SO
 Chester County SC SO
 Chester Township OH PD
-Chesterfield MO PD
 Chesterfield Twp MI PD
 Chetek WI PD
 Cheviot OH PD
 Childersburg AL PD
+Chilton County AL SO
 Chippewa PA PD
 Christian County MO SO
 Cicero IN PD
@@ -2650,7 +2633,6 @@ Clayton County GA PD
 Clayton County GA SO
 Clayton NC PD
 Clayton OH PD
-Clearwater FL PD
 Cleveland Clinic OH PD
 Cleveland County NC SO
 Cleveland Metro Parks OH PD
@@ -2684,7 +2666,6 @@ Columbus GA PD
 Columbus IN PD
 Columbus NC PD
 Columbus Regional Airport Authority OH PD
-Commerce GA PD
 Concord NC PD
 Connersville IN PD
 Conyers GA PD
@@ -2724,7 +2705,6 @@ Crystal Lake IL PD
 CSX Railroad PD
 Cullman County AL SO
 Cumberland Metro IN PD
-Cumberland WI PD
 Cumby TX PD
 Cumming GA PD
 Currituck County NC SO
@@ -2740,7 +2720,6 @@ Danville KY PD
 Daphne AL PD
 Darlington County SC SO
 Davenport FL PD
-Davenport IA PD
 Davie County NC SO
 Davison Township MI PD
 Dawson County GA SO
@@ -2796,7 +2775,6 @@ Eaton OH PD
 Eau Claire County WI SO
 Ector County TX SO
 Edgecombe County NC SO
-Edgewood KY PD
 Edinburg TX PD
 Edinburgh IN PD
 Edmundson MO PD
@@ -2821,7 +2799,6 @@ Enon OH PD
 Erath County TX SO
 Erie County NY SO
 Erie County OH SO
-Erwin NC PD
 Erwin TN PD
 Escambia County FL SO
 Etowah County AL SO
@@ -2833,7 +2810,6 @@ Evansville IN PD
 Evendale OH PD
 Fairborn OH PD
 Fairburn GA PD
-Fairfax OH PD
 Fairfield County SC SO
 Fairfield Glade TN PD
 Fairfield PD - OH
@@ -2861,7 +2837,6 @@ Flint Township MI PD
 Flock Safety - Sales
 Flora- IL - PD
 Florence AL PD
-Florence Co. WI SO
 Florence County SC SO
 Florida Atlantic University FL PD
 Florida City FL PD
@@ -2910,7 +2885,6 @@ Gallia County OH SO
 Galveston County TX SO
 Galveston TX PD
 Garden City GA PD
-Garden City MI PD
 Gardendale AL PD
 Garfield Heights OH PD
 Garrard County KY SO
@@ -2931,7 +2905,6 @@ Georgia Dept. of Corrections Intelligence Unit (GA)
 Georgia State University GA PD
 German Township OH PD
 Germantown TN PD
-Gibson County TN SO
 Gibsonburg OH PD
 Gilbert AZ PD
 Giles County TN SO
@@ -2944,6 +2917,7 @@ Glenwillow OH PD
 Glenwood IL PD
 Gluckstadt MS PD
 Golf Manor OH PD
+Goodlettsville TN PD
 Goose Creek SC PD
 Gordon State College PD (GA)
 Goshen IN PD
@@ -2961,7 +2935,7 @@ Graves County KY SO
 Gray County TX SO
 Gray GA PD
 Grayslake IL PD
-Great Parks of Hamilton County OH PD
+Great Parks of Hamilton County OH
 Greater Cleveland Regional Transit Authority OH PD
 Green Springs OH PD
 Green Township OH PD
@@ -3112,7 +3086,6 @@ Ingalls IN PD
 Iowa Department of Corrections
 Iredell County NC SO
 Iroquois IL SO
-Irving TX PD
 Itasca IL PD
 Jackson AL PD
 Jackson County GA SO
@@ -3155,7 +3128,6 @@ Juneau County WI SO
 Kalamazoo Township MI PD
 Kane County Forest Preserve IL PD
 Kankakee County IL SO
-Kenmore Village NY PD
 Kenner LA PD
 Kennesaw GA PD
 Kenosha County WI SO
@@ -3201,7 +3173,6 @@ Lantana FL PD
 Lapel IN PD
 Laporte County IN SO
 LaSalle Co. IL SO - New
-Lathrup Village MI PD
 Lauderdale County AL SO
 Lauderdale County TN SO
 Laurel DE PD
@@ -3299,7 +3270,6 @@ Manchester TN PD
 Mansfield OH PD
 Mansfield TX PD
 Maple Heights OH PD
-Maplewood MO PD
 Marathon County WI SO
 Margate FL PD
 Marianna FL PD
@@ -3382,7 +3352,6 @@ MO - Sparta PD
 Mogadore OH PD
 Monahans TX PD
 Moncks Corner SC PD
-Monmouth IL PD
 Monon IN PD
 Monroe County GA SO
 Monroe County MI SO
@@ -3460,7 +3429,6 @@ New Castle IN PD
 New Chicago IN PD
 New Ellenton SC PD
 New Knoxville OH PD
-New London OH PD
 New Madrid County MO SO
 New Paris OH PD
 New Richmond OH PD
@@ -3501,7 +3469,6 @@ Norwood OH PD
 Nottawaseppi Huron Band of the Potawatomi Tribal Police MI
 Novi MI PD
 Oak Lawn IL PD
-Oak Park MI Dept of Public Safety
 Oak Ridge TN PD
 Oakland County MI SO
 Oakland TN PD
@@ -3514,7 +3481,6 @@ Oconee County SC SO
 Ogle County IL SO
 Oglethorpe County GA SO
 Oglethorpe GA PD
-OH - Blanchester PD
 OH - Bridgeport PD
 OH - Butler County SO
 OH - Chillicothe PD
@@ -3560,7 +3526,6 @@ Orange County FL SO
 Orange Village OH PD
 Orangeburg Department of Public Safety SC
 Oregon OH PD
-Orland Hills IL PD
 Orlando FL PD
 Orleans County NY SO
 Osage Beach MO PD
@@ -3725,8 +3690,6 @@ Ross Township PA PD
 Rossford OH PD
 Roswell GA PD
 Round Lake Beach IL PD
-Round Lake Park IL PD
-Rowan County NC SO
 Royal Oak MI PD
 Rusk CO TX SO
 Russell County AL SO
@@ -3808,6 +3771,7 @@ South Plains Auto Theft Task Force TX
 South Sioux City NE PD
 Southaven MS PD
 Southern Illinois University IL PD
+Southern Ohio Drug Task Force (OH)
 Southern Regl PA PD
 Southfield MI PD
 Southgate KY PD
@@ -4018,7 +3982,6 @@ Watertown WI PD
 Waterville OH PD
 Waukesha County WI SO
 Waukesha WI PD
-Waukon IA PD
 Wauseon OH PD
 Wauwatosa WI PD
 Waxhaw NC PD
@@ -4100,7 +4063,6 @@ Wyandot County OH SO
 Wyandotte MI PD
 Wynne School District 9 AR PD
 Wyoming MI PD
-Wyoming OH PD
 Xenia OH PD
 York County SC SO
 Youngstown OH PD
