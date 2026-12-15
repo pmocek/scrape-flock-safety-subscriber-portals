@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Sat Dec 05 2026
+Last updated: Mon Dec 14 2026
 
 Overview
 
@@ -17,19 +17,17 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-3,502 alerts
+3,732 alerts
 California SVS - Stolen Plate
-3,440
+3,676
 California SVS - Stolen Vehicle
-59
-California SVS - Felony Vehicles
-3
+56
 
 Data Retention
 
 The number of days data is retained.
 
-30 days
+365 days
 
 LPR Cameras (Qty 75 Flock ALPR and Qty 73 non-Flock ALPR capable Traffic cameras)
 
@@ -41,13 +39,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,147,211
+1,751,888
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-304
+331
 
 Hotlists Alerted On
 
@@ -59,15 +57,15 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-11,025
+11,306
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
-Burglary/Breaking & Entering
 Motor Vehicle Theft/Stolen
 Sex Offenses
+Burglary/Breaking & Entering
 Hit and Run/Car Accident
 
 Sharing Network Data With
@@ -180,7 +178,6 @@ Escondido CA PD
 Fairfield CA PD
 Folsom CA PD
 Fontana CA PD
-Foothill-DeAnza CA PD
 Fort Bragg CA PD
 Foster City CA PD
 Fountain Valley CA PD
