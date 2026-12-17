@@ -5,7 +5,7 @@ Visit Flock
 Gluckstadt MS PD
 Transparency Portal
 
-Last updated: Wed Dec 16 2026
+Last updated: Thu Dec 17 2026
 
 Overview
 
@@ -36,7 +36,7 @@ kerry minninger
 
 Total user search sessions over the last 30 days.
 
-84
+82
 
 Hotlists Alerted On
 
@@ -48,13 +48,13 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,330
+3,294
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
+Motor Vehicle Theft/Stolen
 Hit and Run/Car Accident
 Traffic Infraction
 City Planning/Traffic Analysis
@@ -2193,7 +2193,6 @@ Lavonia GA PD
 Lawrence County District Attorney's Office PA
 Lawrence County IN SO
 Lawrence IN PD
-Lawrenceville GA PD
 Leake County MS SO
 Leander TX PD
 Lebanon IN PD
