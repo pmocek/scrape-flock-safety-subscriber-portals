@@ -5,7 +5,7 @@ Visit Flock
 Clear Lake IA PD
 Transparency Portal
 
-Last updated: Tue Dec 15 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
@@ -30,13 +30,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-67,403
+67,380
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-23
+25
 
 Hotlists Alerted On
 
