@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Mon Dec 14 2026
+Last updated: Thu Dec 17 2026
 
 Overview
 
@@ -17,11 +17,11 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-3,732 alerts
+3,749 alerts
 California SVS - Stolen Plate
-3,676
+3,704
 California SVS - Stolen Vehicle
-56
+45
 
 Data Retention
 
@@ -39,13 +39,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,751,888
+1,757,119
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-331
+334
 
 Hotlists Alerted On
 
@@ -57,7 +57,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-11,306
+11,223
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -217,7 +217,6 @@ La Mesa CA PD
 La Verne CA PD
 Laguna Beach CA PD
 Lake County CA SO
-Lakeport CA PD
 Lancaster CA PD
 Lathrop CA PD
 Lincoln CA PD
@@ -529,7 +528,6 @@ La Habra CA PD
 La Mesa CA PD
 La Verne CA PD
 Laguna Beach CA PD
-Lakeport CA PD
 Lancaster CA PD
 Lassen County SO (CA)
 Lathrop CA PD
