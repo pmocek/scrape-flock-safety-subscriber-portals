@@ -1,0 +1,39 @@
+id,searchDate,networkCount,reason,offenseType
+c5ef61b6-a605-4db5-86f6-eb8ff417e16d,2026-12-17T07:41:14.401Z,5058,Vehicle Fled,Traffic Infraction
+8539d317-3e94-4a15-a4d5-c98e29e03aa9,2026-12-17T04:32:37.968Z,1,Vehicle Fled,Traffic Infraction
+4868a598-f4de-4336-9a4e-d54e5986adb8,2026-12-15T18:39:28.406Z,1447,INVESTIGATON,Larceny/Theft Offenses
+a2e317e2-cdaf-4514-b5a7-9c0b49fe9997,2026-12-15T16:49:51.597Z,1,INVESTIGATON,Larceny/Theft Offenses
+d3945a6a-a14c-4037-870d-ab115df3ee1c,2026-12-15T14:50:04.487Z,1,investigation,Disorderly Conduct/Disturbance
+3f34f01b-13d1-46a0-b9cd-941e78f76ff7,2026-12-14T01:02:42.746Z,5337,Wanted Subject,Assault/Battery Offenses (Domestic)
+2e1a0f5a-8c2e-4f57-9551-dfe6fc0d169f,2026-12-13T21:03:01.792Z,1,INVESTIGATION,Traffic Infraction
+22af3afc-3231-4481-b0ed-d75724138ec1,2026-12-13T08:40:36.239Z,5353,suspicious behavior/drugs located,Drugs/Narcotics
+c12fb322-200b-4e08-bd84-8cd42d557896,2026-12-11T16:41:37.391Z,5066,INVESTIGATION,Traffic Infraction
+db2d5e46-7ee0-4a35-b4e6-19fec28dfc0a,2026-12-11T15:26:07.075Z,5067,INVESTIGATION,Traffic Infraction
+e746f8bd-139a-4743-922d-a37ed439190a,2026-12-09T04:01:23.954Z,706,10-99 for agg domestic battery (Chris Folk),Assault/Battery Offenses (Domestic)
+f2e64884-fb47-46dc-8052-263931b22d36,2026-12-08T05:02:28.095Z,5448,Drug Sales,Drugs/Narcotics
+cf7cc7c5-4a1d-417d-a809-948f7982dfe3,2026-12-08T04:40:27.885Z,1,Drug Sales,Drugs/Narcotics
+cf90411a-1baf-4116-bbc2-279d62522628,2026-12-07T21:13:01.188Z,1,10-50,Hit and Run/Car Accident
+0171b86d-db09-43a4-98bc-e4586cec60c1,2026-12-06T15:57:48.407Z,1,LOCATION,Motor Vehicle Theft/Stolen
+db1e48f3-ce08-4e9a-8789-9ad75cb48781,2026-12-05T21:52:53.503Z,5463,INVESTIGATON,Missing/Endangered Person/Runaway
+98e03cc9-90d5-4410-896e-b58ef86fe578,2026-12-03T15:31:35.768Z,1,investigation,Disorderly Conduct/Disturbance
+671244af-92c5-46fd-839e-b000274e8972,2026-12-03T14:06:29.793Z,1393,Investigate,Assault/Battery Offenses (Domestic)
+11849068-e63d-4189-aaa2-52a4c5a30b5b,2026-12-03T03:08:08.817Z,1451,AGG DOMSTIC SUSPECT,Assault/Battery Offenses (Domestic)
+c36f8061-46ca-45ba-9921-ce64f49f076f,2026-12-02T20:23:44.047Z,5171,INVESTIGATION,Traffic Infraction
+8166a4dc-7384-4d5a-93ec-0a71d8f43df5,2026-12-02T19:30:13.404Z,1,INVESTIGATION,Driving Under the Influence (DUI/DWI/OWI/OVI)
+29dc0b80-98ce-416b-aad2-0b9cd115430d,2026-12-02T18:39:20.171Z,1393,Investigate,Assault/Battery Offenses (Domestic)
+4923a1b9-ef3d-4c3d-b221-b3ce942ab3fb,2026-12-02T06:50:34.233Z,714,VEHICLE REPORTED STOLEN,Motor Vehicle Theft/Stolen
+c82aabbc-7790-408e-b29d-3dff4568611c,2026-12-01T21:12:56.357Z,1394,Investigate,Assault/Battery Offenses (Domestic)
+23d6fc60-8895-4a73-bf67-bf92fda65a21,2026-12-01T18:07:36.218Z,1459,MISSING,Missing/Endangered Person/Runaway
+7e62a6b9-808d-4381-b880-1187b68fa38b,2026-12-01T01:47:01.511Z,1398,Investigate,Assault/Battery Offenses (Domestic)
+7dc75620-dcb5-4c7a-9032-a76fbd300d4a,2026-11-30T21:28:52.846Z,1398,Investigate,Assault/Battery Offenses (Domestic)
+6bf3f64f-3be3-4078-bb21-f2fd7eadb194,2026-11-30T20:49:52.233Z,1,SUSPECT FLED,Assault/Battery Offenses (Domestic)
+19768a8a-7ac7-419c-b7da-a18bcae54624,2026-11-30T19:16:00.672Z,1471,UUW,Weapons Offense (Guns/Shots Fired)
+c91648ac-8184-4e2d-bd82-12cbbc6b8db6,2026-11-29T02:19:51.025Z,1389,Investigate,Destruction/Damage/Vandalism of Property
+2828bd56-8696-4dd6-9d53-8968959af3c7,2026-11-29T02:00:30.647Z,5467,Forbes Homicide Case,Homicide/Death Investigation
+0b4b9d32-b631-4806-ae3f-503ebe1117cd,2026-11-29T01:57:54.911Z,5467,Forbes Homicide Case,Homicide/Death Investigation
+b6482709-ad2e-4685-b050-6fd0c1a21b34,2026-11-24T15:16:13.418Z,5438,INVESTIGATIO,Assault/Battery Offenses (Domestic)
+f0dd3570-6f75-4443-86f4-afb9e852e8ee,2026-11-22T21:10:36.486Z,1,INVESTIGATON,Motor Vehicle Theft/Stolen
+2da527ca-1cee-4afc-9c29-d87542b0bbfb,2026-11-22T21:05:17.725Z,1462,LOCATION,Motor Vehicle Theft/Stolen
+d9a363a6-d9df-41d3-b386-d47a8b7713cc,2026-11-22T20:12:49.651Z,695,INVESTIGATON,Destruction/Damage/Vandalism of Property
+f9120274-f7a1-451c-995e-9c161b056aaf,2026-11-21T16:01:29.765Z,695,INVESTIGATON,Destruction/Damage/Vandalism of Property
+e33081f1-28f3-4e77-8a15-070417071c93,2026-11-18T16:20:23.921Z,3,Narcotics Investigation,Drugs/Narcotics
