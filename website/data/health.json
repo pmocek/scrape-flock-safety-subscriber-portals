@@ -2,11 +2,11 @@
   "agencies_monitored": 225,
   "agencies_in_inventory": 1054,
   "agencies_unchecked": 829,
-  "ok": 155,
-  "blocked": 62,
-  "error": 8,
+  "ok": 144,
+  "blocked": 72,
+  "error": 9,
   "first_check": "2026-06-25T19:38:03.746729+00:00",
-  "last_check": "2026-12-18T23:10:22.742684+00:00",
+  "last_check": "2026-12-19T02:44:22.056604+00:00",
   "daily": [
     {
       "date": "2026-06-25",
@@ -511,6 +511,13 @@
       "ok": 58,
       "error": 4,
       "blocked": 88
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 30,
+      "ok": 0,
+      "error": 2,
+      "blocked": 28
     }
   ],
   "agencies": [
@@ -15150,10 +15157,10 @@
     },
     {
       "slug": "des-moines-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T22:39:22.908434+00:00",
-      "checks_recorded": 61,
+      "status": "error",
+      "detail": "http_403",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 62,
       "series": [
         {
           "date": "2026-06-25",
@@ -15378,15 +15385,22 @@
           "ok": 2,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 1,
+          "blocked": 0
         }
       ]
     },
     {
       "slug": "des-moines-wa-pd-",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T22:39:22.908434+00:00",
-      "checks_recorded": 33,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 34,
       "series": [
         {
           "date": "2026-10-14",
@@ -15583,15 +15597,22 @@
           "ok": 2,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "des-moines-wa-pd-wa",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T22:39:22.908434+00:00",
-      "checks_recorded": 31,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-14",
@@ -15781,15 +15802,22 @@
           "ok": 2,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "des-moines-wa-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T00:05:03.133698+00:00",
-      "checks_recorded": 29,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 30,
       "series": [
         {
           "date": "2026-10-14",
@@ -15972,15 +16000,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "des-moines-wa-wa-pd-",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T00:05:03.133698+00:00",
-      "checks_recorded": 29,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 30,
       "series": [
         {
           "date": "2026-10-14",
@@ -16177,15 +16212,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "douglas-county-wa-so",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-08T00:05:03.133698+00:00",
-      "checks_recorded": 29,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 30,
       "series": [
         {
           "date": "2026-10-14",
@@ -16389,15 +16431,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "dupont-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-07T10:34:29.724500+00:00",
-      "checks_recorded": 28,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 29,
       "series": [
         {
           "date": "2026-10-13",
@@ -16594,15 +16643,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "east-wenatchee-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-07T10:34:29.724500+00:00",
-      "checks_recorded": 27,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 28,
       "series": [
         {
           "date": "2026-10-13",
@@ -16785,15 +16841,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "east-wenatchee-wa-pd-",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-07T10:34:29.724500+00:00",
-      "checks_recorded": 26,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 27,
       "series": [
         {
           "date": "2026-10-13",
@@ -16962,15 +17025,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "eatonville-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-07T10:34:29.724500+00:00",
-      "checks_recorded": 55,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 56,
       "series": [
         {
           "date": "2026-06-25",
@@ -17167,15 +17237,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "edmonds-wa-pd",
-      "status": "ok",
-      "detail": "http_200",
-      "last_checked": "2026-12-07T10:34:29.724500+00:00",
-      "checks_recorded": 56,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 57,
       "series": [
         {
           "date": "2026-06-25",
@@ -17379,15 +17456,22 @@
           "ok": 1,
           "error": 0,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "edmonds-wa-pd-",
-      "status": "error",
-      "detail": "http_403",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 27,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 28,
       "series": [
         {
           "date": "2026-10-13",
@@ -17556,6 +17640,13 @@
           "ok": 0,
           "error": 1,
           "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -17563,8 +17654,8 @@
       "slug": "ellensburg-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 57,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 58,
       "series": [
         {
           "date": "2026-06-25",
@@ -17764,6 +17855,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -17775,8 +17873,8 @@
       "slug": "ellensburg-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -17959,6 +18057,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -17966,8 +18071,8 @@
       "slug": "enumclaw-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -18150,6 +18255,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -18157,8 +18269,8 @@
       "slug": "everett-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 57,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 58,
       "series": [
         {
           "date": "2026-06-25",
@@ -18355,6 +18467,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -18362,8 +18481,8 @@
       "slug": "everett-wa-pd-",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 28,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 29,
       "series": [
         {
           "date": "2026-10-13",
@@ -18528,6 +18647,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -18539,8 +18665,8 @@
       "slug": "federal-cowlitz-indian-tribal-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 28,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 29,
       "series": [
         {
           "date": "2026-10-13",
@@ -18705,6 +18831,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -18716,8 +18849,8 @@
       "slug": "federal-way-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -18903,6 +19036,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -18914,8 +19054,8 @@
       "slug": "federal-way-wa-pd-",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 32,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 33,
       "series": [
         {
           "date": "2026-10-13",
@@ -19105,6 +19245,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -19112,8 +19259,8 @@
       "slug": "flock-safety-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 32,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 33,
       "series": [
         {
           "date": "2026-10-13",
@@ -19303,6 +19450,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -19310,8 +19464,8 @@
       "slug": "flock-safety-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -19490,6 +19644,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -19501,8 +19662,8 @@
       "slug": "goldendale-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -19692,6 +19853,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -19699,8 +19867,8 @@
       "slug": "grandview-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -19879,6 +20047,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -19890,8 +20065,8 @@
       "slug": "granger-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -20081,6 +20256,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -20088,8 +20270,8 @@
       "slug": "granite-falls-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 30,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 31,
       "series": [
         {
           "date": "2026-10-13",
@@ -20268,6 +20450,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -20279,8 +20468,8 @@
       "slug": "grant-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 30,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 31,
       "series": [
         {
           "date": "2026-10-13",
@@ -20459,6 +20648,13 @@
         },
         {
           "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -20470,8 +20666,8 @@
       "slug": "hoquiam-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 30,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 31,
       "series": [
         {
           "date": "2026-10-13",
@@ -20654,6 +20850,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -20661,8 +20864,8 @@
       "slug": "issaquah-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 30,
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 31,
       "series": [
         {
           "date": "2026-10-13",
@@ -20845,15 +21048,22 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "kelso-wa-pd",
-      "status": "blocked",
-      "detail": "cloudflare",
-      "last_checked": "2026-12-18T19:19:45.336249+00:00",
-      "checks_recorded": 31,
+      "status": "error",
+      "detail": "http_403",
+      "last_checked": "2026-12-19T02:44:22.056604+00:00",
+      "checks_recorded": 32,
       "series": [
         {
           "date": "2026-10-13",
@@ -21036,6 +21246,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 1,
+          "blocked": 0
         }
       ]
     },
