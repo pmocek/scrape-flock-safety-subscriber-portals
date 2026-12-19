@@ -5,7 +5,7 @@ Visit Flock
 Montgomery TWP NJ PD
 Transparency Portal
 
-Last updated: Fri Dec 18 2026
+Last updated: Sat Dec 19 2026
 
 Overview
 
@@ -25,13 +25,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-241,498
+245,260
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-40
+43
 
 Hotlists Alerted On
 
@@ -43,7 +43,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-52,792
+53,424
 Policy & Trust
 
 What's Detected
