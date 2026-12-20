@@ -5,7 +5,7 @@ Visit Flock
 Gluckstadt MS PD
 Transparency Portal
 
-Last updated: Thu Dec 17 2026
+Last updated: Sun Dec 20 2026
 
 Overview
 
@@ -36,7 +36,7 @@ kerry minninger
 
 Total user search sessions over the last 30 days.
 
-82
+88
 
 Hotlists Alerted On
 
@@ -48,16 +48,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,294
+3,302
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Wanted Person (Arrest Warrant/Fugitive)
 Motor Vehicle Theft/Stolen
-Hit and Run/Car Accident
-Traffic Infraction
 City Planning/Traffic Analysis
+Traffic Infraction
+Financial Crime (Embezzlement/Fraud)
 
 Sharing Network Data With
 
@@ -1555,7 +1555,6 @@ Alabama Department of Corrections
 Alabama Law Enforcement Agency (ALEA)
 Alabaster AL PD
 Alachua FL PD
-Albertville AL PD
 Albion MI DPS
 Alcoa TN PD
 Alexander AR PD
@@ -2106,7 +2105,6 @@ Itasca IL PD
 Jack County TX SO
 Jackson AL PD
 Jackson County GA SO
-Jackson County MI SO
 Jackson County MS SO
 Jackson County NC SO
 Jackson MI PD
