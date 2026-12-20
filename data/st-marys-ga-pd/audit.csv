@@ -1,4 +1,19 @@
 id,userId,searchDate,networkCount,reason
+acc351fe-2887-4bee-acae-57a1b4ae170e,***,2026-12-18T17:40:54.132Z,2,ICAC case
+87bb4ee5-64f9-45f4-91ec-beaedaf8b017,***,2026-12-18T15:31:27.569Z,2,ICAC case
+bd2f0142-23e3-47f0-b23e-98f889ff7e04,***,2026-12-17T15:26:28.647Z,2,Stolen Tag - vehicle hit on KPD hotlist; was notified. St. Marys Rd
+77aac17b-2d3d-4484-a6bf-a41a1392990f,***,2026-12-14T14:42:23.041Z,118,Wanted male driving vehicle
+283c62e3-f9c4-40ef-a97d-144976e97bf9,***,2026-12-10T19:16:21.696Z,4609,Stolen Tag - vehicle hit on KPD hotlist; was notified. St. Marys Rd
+382abed4-61eb-4d95-83e0-5bbd2448701c,***,2026-12-09T21:10:17.730Z,118,Wanted male driving vehicle
+a4040d9c-9e0a-43b0-a8e1-1d2afb671cac,***,2026-12-09T16:15:46.411Z,2,
+652f2c56-e905-4f27-b565-b7f316d429e7,***,2026-12-09T15:26:11.583Z,2,Wanted male driving vehicle
+e118a260-360c-4f6d-8b56-f3e79ec9d105,***,2026-12-08T21:05:53.908Z,2,CELLPHONE THEFT
+b86a25bd-28e8-4989-be21-6f48fa48d3bd,***,2026-12-07T16:41:03.220Z,2,suspect vehicle
+391ed942-e9a0-423c-8785-b8c6c2ca9448,***,2026-12-07T15:40:22.726Z,118,suspect vehicle
+77dfb334-3057-46b2-ba48-523d6b5470ab,***,2026-12-04T16:07:58.304Z,2,identify vehicle
+3aa66cc5-06ad-4c64-ae84-778d11792f18,***,2026-12-04T13:15:52.194Z,2,identify vehicle
+c2d6e229-67c6-490b-ab22-e804092c1c76,***,2026-12-03T20:29:01.239Z,1,identify vehicle
+d19a4d92-b7c3-44d3-8dc4-7fc8504294af,***,2026-12-03T19:43:35.784Z,2,identify vehicle
 dd9c947a-2acb-416f-bd72-1564802f1f1d,***,2026-11-19T21:03:07.369Z,118,suspect vehicle
 a7bc5593-1c76-43f3-87d0-d92ce5e4e592,***,2026-11-19T20:41:19.932Z,118,suspect vehicle
 010f9f49-aeb6-4d63-a35c-77fc5e707754,***,2026-11-19T18:22:21.303Z,118,suspect vehicle

@@ -5,7 +5,7 @@ Visit Flock
 St. Marys GA PD
 Transparency Portal
 
-Last updated: Sun Nov 22 2026
+Last updated: Sun Dec 20 2026
 
 Overview
 
@@ -54,16 +54,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-161
+77
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Larceny/Theft Offenses
+Destruction/Damage/Vandalism of Property
+Sex Offenses
 Wanted Person (Arrest Warrant/Fugitive)
-Motor Vehicle Theft/Stolen
-Hit and Run/Car Accident
-Homicide/Death Investigation
+Stolen Property Offenses
+Child Abuse/Neglect
 
 Sharing Network Data With
 
@@ -340,6 +340,7 @@ Charleston County SC SO
 Chatham County GA PD
 Chatham County GA SO
 Chatham-Savannah Counter Narcotics Team
+Chilton County AL SO
 Clarendon County SC SO
 Claxton GA PD
 Coffee County GA SO
@@ -358,6 +359,7 @@ Georgia Bureau of Investigation (GBI)
 Georgia Dept. of Corrections Intelligence Unit (GA)
 Glynn County GA PD
 Glynn County GA SO
+Goodlettsville TN PD
 Haywood County NC SO
 Henderson County NC SO
 Holly Hill FL PD
@@ -400,6 +402,7 @@ Twiggs County GA SO
 Valdosta GA PD
 Walterboro SC PD
 Washington County SO - GA
+Wilkinson County GA SO
 Zebulon GA PD
 Policy & Trust
 
