@@ -5,14 +5,14 @@ Visit Flock
 Braidwood IL PD
 Transparency Portal
 
-Last updated: Tue Nov 17 2026
+Last updated: Mon Dec 21 2026
 
 Overview
 
 Braidwood IL PD uses Flock Safety technology to capture objective evidence without compromising on individual privacy. Braidwood IL PD utilizes retroactive search to solve crimes after they've occurred. Additionally, Braidwood IL PD utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage and guardrails are in place, they have made the below policies and usage statistics available to the public.
 
 Community Impact
-74
+121
 ILLINOIS SUCCESS STORIES IN THE NEWS
 Featured Success Stories
 
@@ -46,19 +46,17 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-74 alerts
-NCIC - Violent Person
-27
+50 alerts
 NCIC - Sex Offender
-21
+29
+NCIC - Violent Person
+12
 NCIC - Stolen Plate
-13
-NCIC - Warrants
-6
-NCIC - Stolen Vehicle
 4
-NCIC - Protection Order
-3
+NCIC - Warrants
+4
+NCIC - Stolen Vehicle
+1
 
 Data Retention
 
@@ -82,22 +80,22 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-2,038
+2,133
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Larceny/Theft Offenses
-Financial Crime (Embezzlement/Fraud)
 Wanted Person (Arrest Warrant/Fugitive)
-Traffic Infraction
-Burglary/Breaking & Entering
+Welfare Check
+Motor Vehicle Theft/Stolen
+Hit and Run/Car Accident
+Larceny/Theft Offenses
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-113
+97
 Policy & Trust
 
 What's Detected
