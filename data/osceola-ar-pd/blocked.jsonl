@@ -1,1 +1,2 @@
 {"ts": "2026-11-08T16:44:24.788374+00:00", "error": "Cloudflare", "consecutive_blocks": 1, "backoff_hours": 1, "retry_after": "2026-11-08T17:44:24.788374+00:00"}
+{"ts": "2026-12-22T17:39:19.804013+00:00", "error": "Cloudflare", "consecutive_blocks": 2, "backoff_hours": 1, "retry_after": "2026-12-22T18:39:19.804013+00:00"}
