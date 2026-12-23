@@ -5,84 +5,75 @@ Visit Flock
 Eaton CO PD
 Transparency Portal
 
-Last updated: Mon Nov 02 2026
+Last updated: Tue Dec 22 2026
 
 Overview
 
 Eaton CO PD uses Flock Safety technology to capture objective evidence without compromising on individual privacy. Eaton CO PD utilizes retroactive search to solve crimes after they've occurred. Additionally, Eaton CO PD utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage and guardrails are in place, they have made the below policies and usage statistics available to the public.
 
 Community Impact
-86
+137
 COLORADO SUCCESS STORIES IN THE NEWS
 In the Colorado News
-BERTHOUD, CO
-6/17/2026
+COMMERCE CITY, CO
+11/13/2026
 
-STOLEN VEHICLE RECOVERY
+ASSAULT / AGGRAVATED ASSAULT
 
-Flock LPR Helps Recover Stolen Vehicle in Berthoud, Colorado
-LPR
-Read full story
-EDGEWATER, CO
-5/23/2026
-
-HOMICIDE / MURDER
-
-Flock LPR Helps Locate Shooting Suspect in Edgewater, CO
+Flock LPR Helps Locate Attempted Murder Suspect in Commerce City, CO
 LPR
 Read full story
 AURORA, CO
-5/5/2026
+10/20/2026
 
-STOLEN VEHICLE RECOVERY
+ASSAULT / AGGRAVATED ASSAULT
 
-Flock LPR Alert Leads to Kidnapping and Stolen Vehicle Arrest in Aurora
+Flock LPR Helps Aurora Police Arrest Shooting Suspect in 18 Minutes
 LPR
 Read full story
 AURORA, CO
-4/12/2026
+10/9/2026
 
-STOLEN VEHICLE RECOVERY
+ASSAULT / AGGRAVATED ASSAULT
 
-Flock LPR Alert Leads to Stolen Vehicle Recovery in Aurora, CO
+Flock Cameras Help Locate Suspect Truck After Aurora Hit-and-Run
 LPR
 Read full story
 AURORA, CO
-4/1/2026
+9/30/2026
 
-STOLEN VEHICLE RECOVERY
+CARJACKING
 
-Flock LPR Alert Leads to Stolen Car Recovery and Weapons Seizure in Aurora
+Flock LPR Helps Arrest Four Carjacking Suspects After Stolen Honda Found in Aurora
 LPR
 Read full story
+BOULDER, CO
+9/28/2026
+
+ASSAULT / AGGRAVATED ASSAULT
+
+Flock LPR Helps Locate Armed Former Deputy Near Boulder, Colorado
+LPR
+Read full story
+See more solved stories
 Data & Usage Summary
 Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-276 alerts
+242 alerts
 NCIC - Sex Offender
 87
 Colorado Crime Information Center (CCIC) - Misdemeanor
-80
+77
 Colorado Crime Information Center (CCIC) - Stolen Plate
-58
-Colorado Crime Information Center (CCIC) - Stolen Vehicle
-18
+52
 NCIC - Stolen Plate
 13
 Colorado Crime Information Center (CCIC) - Attempt To Locate
-6
-NCIC - Stolen Vehicle
-6
-Colorado Crime Information Center (CCIC) - Missing Person
-3
-NCIC - Missing Person
-3
-Colorado Crime Information Center (CCIC) - Reported Lost
-1
-NCIC - Extreme Risk Protection Order
-1
+8
+Colorado Crime Information Center (CCIC) - Stolen Vehicle
+5
 
 Data Retention
 
@@ -106,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-92,024
+87,470
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-8
+1
 
 Hotlists Alerted On
 
@@ -124,16 +115,12 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-468
+330
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Financial Crime (Embezzlement/Fraud)
-Destruction/Damage/Vandalism of Property
-Welfare Check
-Stolen Property Offenses
-Motor Vehicle Theft/Stolen
+Kidnapping/Abduction
 
 Sharing Network Data With
 
@@ -142,7 +129,6 @@ Organizations granted access to Eaton CO PD data.
 Adams County CO SO
 Arapahoe County CO SO
 Archuleta County CO SO
-Arvada CO PD
 Aurora CO PD
 Basalt CO PD
 Boulder CO PD
@@ -155,6 +141,7 @@ Brush CO PD
 Chaffee County CO SO
 Cherry Hills Village CO PD
 Cheyenne County CO SO
+Cheyenne WY PD
 CO - Colorado Bureau of Investigation
 CO - Craig PD
 CO - Keenesburg PD
@@ -166,6 +153,7 @@ Columbine Valley CO PD
 Commerce City CO PD
 Custer County CO SO
 Dacono CO PD
+Denver International Airport CO
 Douglas County CO SO
 Douglas County Open Spaces & Natural Resources CO
 Durango CO PD
@@ -176,9 +164,9 @@ Erie CO PD
 Firestone CO PD
 Fort Morgan CO PD
 Fountain CO PD
+Fowler CO PD
 Fraser/Winter Park CO PD
 Garfield County CO SO
-Georgetown CO PD
 Glenwood Springs CO PD
 Golden CO PD
 Granby CO PD
@@ -187,12 +175,12 @@ Grand Junction CO PD
 Greeley CO PD
 Hotchkiss CO PD
 Hudson CO PD
-Idaho Springs CO PD
 Jackson County CO SO
 Jefferson County Attorney's Office (CO)
 Jefferson County CO SO
 Johnstown CO PD
 Kiowa County CO Sheriff
+Lafayette CO PD
 Lakeside CO PD
 Lakewood CO PD
 Larimer County CO SO
@@ -202,7 +190,6 @@ Lone Tree CO PD
 Loveland CO PD
 Mead CO PD
 Mesa County CO SO
-Moffat County SO CO
 Montrose CO PD
 Montrose County CO SO
 Monument CO PD
@@ -214,7 +201,6 @@ Northglenn CO PD
 Pueblo CO PD
 Pueblo County CO SO
 Rio Blanco Co SO (CO)
-Silt CO PD
 Staunton State Park CO PD
 Summit County Sheriff's Office (CO)
 Thornton CO PD
@@ -268,7 +254,6 @@ Granby CO PD
 Grand County CO SO
 Hotchkiss CO PD
 Hudson CO PD
-Idaho Springs CO PD
 Jackson County CO SO
 Jefferson County Attorney's Office (CO)
 Johnstown CO PD
@@ -278,7 +263,6 @@ Lone Tree CO PD
 Loveland CO PD
 Mead CO PD
 Mesa County CO SO
-Moffat County SO CO
 Montrose CO PD
 Morrison CO PD
 Mountain Village PD (CO)
@@ -286,8 +270,8 @@ Navajo State Park CO PD
 Northglenn CO PD
 Pueblo CO PD
 Pueblo County CO SO
+Rio Blanco Co SO (CO)
 Staunton State Park CO PD
-Summit County Sheriff's Office (CO)
 Thornton CO PD
 Timnath CO PD
 Town of Superior CO PD
