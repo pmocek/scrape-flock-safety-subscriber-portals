@@ -6,16 +6,48 @@ Visit Flock
 Stamping Ground KY PD
 Transparency Portal
 
-Last updated: Sat Nov 21 2026
+Last updated: Wed Dec 23 2026
 
 Overview
 
 Stamping Ground KY PD uses Flock Safety technology to capture objective evidence without compromising on individual privacy. Stamping Ground KY PD utilizes retroactive search to solve crimes after they've occurred. Additionally, Stamping Ground KY PD utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage and guardrails are in place, they have made the below policies and usage statistics available to the public.
 
 Community Impact
-121
+126
 KENTUCKY SUCCESS STORIES IN THE NEWS
 In the Kentucky News
+LEXINGTON, KY
+11/8/2026
+
+SEXUAL ASSAULT
+
+Flock LPR Helps Identify Suspect in Sexual Assault Case in Lexington, KY
+LPR
+Read full story
+MURRAY, KY
+11/6/2026
+
+STOLEN VEHICLE RECOVERY
+
+Flock Alert Helps Recover Stolen Trailer in Calloway County, KY
+LPR
+Read full story
+HOPKINSVILLE, KY
+11/5/2026
+
+STOLEN VEHICLE RECOVERY
+
+Flock Camera Alert Leads to Stolen Vehicle Recovery in Hopkinsville
+LPR
+Read full story
+LEXINGTON, KY
+11/2/2026
+
+ASSAULT / AGGRAVATED ASSAULT
+
+Flock Cameras Help Identify Shooter in Lexington, KY Juvenile Shooting
+LPR
+Read full story
 SHELBYVILLE, KY
 10/29/2026
 
@@ -24,40 +56,15 @@ STOLEN VEHICLE RECOVERY
 Flock Cameras Help Shelbyville Police Recover Stolen Lexington Car
 LPR
 Read full story
-GLASGOW, KY
-10/25/2026
-
-STOLEN VEHICLE RECOVERY
-
-Flock LPR Alert Leads to Stolen Vehicle Arrest in Glasgow, Kentucky
-LPR
-Read full story
-PADUCAH, KY
-10/13/2026
-
-FUGITIVE / WARRANT APPREHENSION
-
-Flock LPR Helps Deputies Find Wanted Georgia Man in McCracken County, KY
-LPR
-Read full story
-HENDERSON, KY
-10/5/2026
-
-BURGLARY / BREAKING & ENTERING
-
-Flock LPR Helps Arrest Stalking Suspect Before Reaching Victim in Henderson, KY
-LPR
-Read full story
-PADUCAH, KY
-10/1/2026
-
-STOLEN VEHICLE RECOVERY
-
-Flock LPR Alert Leads to Stolen Vehicle Recovery and Arrest in Paducah
-LPR
-Read full story
 See more solved stories
 Data & Usage Summary
+Camera Alert Activity
+
+Camera alerts by source and topic over the last 30 days.
+
+5 alerts
+NCIC - Protection Order
+5
 
 Data Retention
 
@@ -81,7 +88,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-14,452
+23,768
 
 Number of Searches
 
@@ -99,7 +106,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3
+5
 
 Sharing Network Data With
 
@@ -149,7 +156,6 @@ Danville KY PD
 Dayton KY PD
 Delhi Twp OH PD
 Eaton OH PD
-Edgewood KY PD
 Elizabethtown KY PD
 Eminence KY PD
 Evendale OH PD
@@ -169,7 +175,7 @@ Glasgow KY PD
 Golf Manor OH PD
 Grant County IN SO
 Graves County KY SO
-Great Parks of Hamilton County OH PD
+Great Parks of Hamilton County OH
 Hamilton County OH SO
 Hamilton County TN SO
 Hardin County KY SO
@@ -318,7 +324,6 @@ AL - Sylacauga PD
 AL- Clarke County SO
 Alabama Law Enforcement Agency (ALEA)
 Alabaster AL PD
-Albertville AL PD
 Albion MI DPS
 Alcoa TN PD
 Alexander AR PD
@@ -329,7 +334,6 @@ Alpharetta GA PD
 Amberley Village OH PD
 Anchorage KY PD
 Anderson County SC SO
-Anderson County TN SO
 Anderson IN PD
 Anderson SC PD
 Arcanum OH PD
@@ -428,6 +432,7 @@ Cherokee County GA SO
 Chester County SC SO
 Chesterfield Twp MI PD
 Cheviot OH PD
+Chilton County AL SO
 Chippewa PA PD
 Christian County KY SO
 Christian County MO SO
@@ -483,7 +488,6 @@ Dale County AL SO
 Dandridge TN PD
 Danville KY PD
 Darlington County SC SO
-Davenport IA PD
 Davie County NC SO
 Davison Township MI PD
 Deactivated Users
@@ -522,7 +526,6 @@ Elkhart PD IN
 Ellijay GA PD
 Elwood IN PD
 Erie County NY SO
-Erwin NC PD
 Etowah County AL SO
 Eufaula AL PD
 Eureka MO PD
@@ -574,7 +577,6 @@ Gahanna OH PD
 Gainesville GA PD
 Galesburg IL PD
 Gallia County OH SO
-Garden City MI PD
 Gardendale AL PD
 Garfield Heights OH PD
 Garrard County KY SO
@@ -589,6 +591,7 @@ Germantown TN PD
 Glasgow KY PD
 Glendale OH PD
 Golf Manor OH PD
+Goodlettsville TN PD
 Goshen IN PD
 Grand Blanc Twp MI PD
 Grand Rapids MI PD
@@ -596,7 +599,7 @@ Grand Traverse County MI SO
 Grandville PD MI
 Grant County IN SO
 Grayslake IL PD
-Great Parks of Hamilton County OH PD
+Great Parks of Hamilton County OH
 Green Township OH PD
 Greenbrier TN PD
 Greencastle IN PD
@@ -680,7 +683,6 @@ Iredell County NC SO
 Iroquois IL SO
 Itasca IL PD
 Jackson AL PD
-Jackson County MI SO
 Jackson MI PD
 Jackson MS PD
 Jasper AL PD
@@ -737,7 +739,6 @@ Lavonia GA PD
 Lawrence County District Attorney's Office PA
 Lawrence County IN SO
 Lawrenceburg KY PD
-Lawrenceville GA PD
 LDG Master Account
 Leake County MS SO
 Lebanon TN PD
@@ -928,7 +929,6 @@ Peachtree City GA PD
 Peachtree Corners GA Marshal's Office
 Pelham AL PD
 Pell City AL PD
-Peoria IL PD
 Peotone IL PD
 Perkins Township OH PD
 Perry County MO SO
@@ -999,10 +999,10 @@ Roseville MI PD
 Ross Township OH PD
 Ross Township PA PD
 Rossford OH PD
-Rowan County NC SO
 Russell County AL SO
 Russellville AL PD
 Rutledge TN PD
+Saginaw MI PD
 Saline County AR SO
 Sandy Springs GA PD
 Sangamon County IL SO
@@ -1047,6 +1047,7 @@ South Bend IN PD
 South Central MO Drug Task Force
 Southaven MS PD
 Southern Illinois University IL PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Southgate KY PD
 Sparta TN PD
@@ -1086,7 +1087,6 @@ Taylor County KY SO
 Taylor MI PD
 Taylorsville KY PD
 Tell City IN PD
-Terre Haute IN PD
 Thomas County GA SO
 Thomasville AL PD
 Tift County GA SO
@@ -1129,7 +1129,6 @@ Vernon County WI SO
 Versailles KY PD
 Vestavia Hills AL PD
 Vigo County IN SO
-Villa Park IL PD
 Villa Rica GA PD
 Vine Grove KY PD
 Virden IL PD
