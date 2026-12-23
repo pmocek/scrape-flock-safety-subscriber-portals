@@ -5,7 +5,7 @@ Visit Flock
 Gluckstadt MS PD
 Transparency Portal
 
-Last updated: Tue Dec 22 2026
+Last updated: Wed Dec 23 2026
 
 Overview
 
@@ -36,7 +36,7 @@ kerry minninger
 
 Total user search sessions over the last 30 days.
 
-85
+89
 
 Hotlists Alerted On
 
@@ -48,16 +48,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,319
+3,289
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Wanted Person (Arrest Warrant/Fugitive)
 City Planning/Traffic Analysis
-Motor Vehicle Theft/Stolen
 Traffic Infraction
 Financial Crime (Embezzlement/Fraud)
+Hit and Run/Car Accident
 
 Sharing Network Data With
 
@@ -2463,7 +2463,6 @@ Pelham AL PD
 Pell City AL PD
 Pembroke NC PD
 Pensacola FL PD
-Peoria IL PD
 Peotone IL PD
 Perkins Township OH PD
 Perry County MO SO
@@ -2546,7 +2545,6 @@ Riverdale GA PD
 Riverdale IL PD
 Riverton IL PD
 Riviera Beach FL PD
-Robertson County TN SO
 Robeson County NC SO
 Robinson IL PD
 Robstown TX PD
