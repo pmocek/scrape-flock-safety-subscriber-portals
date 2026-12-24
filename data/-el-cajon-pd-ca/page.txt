@@ -5,7 +5,7 @@ Visit Flock
 El Cajon CA PD
 Transparency Portal
 
-Last updated: Mon Dec 21 2026
+Last updated: Wed Dec 23 2026
 
 Overview
 
@@ -80,13 +80,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-1,416,276
+1,419,773
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-451
+471
 
 Hotlists Alerted On
 
@@ -98,7 +98,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,802
+10,508
 
 Sharing Network Data With
 
@@ -661,7 +661,7 @@ Sutter County CA SO
 Taft CA PD
 Tarpon Springs FL PD
 Tehachapi CA PD
-Tehama County CA SO
+Tehama County CA (SO/PD/FD)
 Tell City IN PD
 Terre Haute IN PD
 Thatcher AZ PD
