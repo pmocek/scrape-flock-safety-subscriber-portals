@@ -28,3 +28,4 @@
 {"ts": "2026-12-24T01:59:17.931302+00:00", "status": "blocked", "detail": "cloudflare"}
 {"ts": "2026-12-24T09:30:39.088097+00:00", "status": "blocked", "detail": "cloudflare"}
 {"ts": "2026-12-24T16:52:37.201110+00:00", "status": "blocked", "detail": "cloudflare"}
+{"ts": "2026-12-25T22:13:14.688993+00:00", "status": "error", "detail": "http_403"}
