@@ -40,3 +40,4 @@
 {"ts": "2026-12-17T10:37:43.025525+00:00", "status": "ok", "detail": "http_200"}
 {"ts": "2026-12-18T23:10:22.742684+00:00", "status": "blocked", "detail": "cloudflare"}
 {"ts": "2026-12-22T08:02:00.947849+00:00", "status": "blocked", "detail": "cloudflare"}
+{"ts": "2026-12-25T09:34:38.374883+00:00", "status": "blocked", "detail": "cloudflare"}
