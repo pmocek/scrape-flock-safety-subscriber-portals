@@ -1,4 +1,10 @@
 id,searchDate,networkCount,reason,offenseType
+1345ba59-bdf1-4b52-95b3-725ffb18c088,2026-12-22T16:00:59.299Z,1454,investigation,Stolen Property Offenses
+1621f2e4-771a-40fd-9f85-8dc92f8953bb,2026-12-22T15:57:26.587Z,1,investigation,Stolen Property Offenses
+7241d82e-e22a-4af0-8bf0-7016e78850d8,2026-12-21T19:22:25.663Z,4,INVESTIGATION,Sex Offenses
+71009b78-bae7-414f-9c91-f43fb3817cf9,2026-12-21T13:00:50.163Z,2,burglary,Burglary/Breaking & Entering
+92d2c051-be01-4e9f-9054-1408fb29b709,2026-12-21T12:59:40.529Z,1,burglary,Burglary/Breaking & Entering
+337ade5b-c7c6-4229-9b08-d2a12008bd38,2026-12-18T16:28:27.506Z,1,POACHING,Traffic Infraction
 c5ef61b6-a605-4db5-86f6-eb8ff417e16d,2026-12-17T07:41:14.401Z,5058,Vehicle Fled,Traffic Infraction
 8539d317-3e94-4a15-a4d5-c98e29e03aa9,2026-12-17T04:32:37.968Z,1,Vehicle Fled,Traffic Infraction
 4868a598-f4de-4336-9a4e-d54e5986adb8,2026-12-15T18:39:28.406Z,1447,INVESTIGATON,Larceny/Theft Offenses
