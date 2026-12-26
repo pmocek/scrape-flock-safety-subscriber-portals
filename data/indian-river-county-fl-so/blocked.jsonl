@@ -3,3 +3,4 @@
 {"ts": "2026-12-04T11:10:13.528867+00:00", "error": "Cloudflare", "consecutive_blocks": 3, "backoff_hours": 1, "retry_after": "2026-12-04T12:10:13.528867+00:00"}
 {"ts": "2026-12-10T10:32:30.803669+00:00", "error": "Cloudflare", "consecutive_blocks": 4, "backoff_hours": 1, "retry_after": "2026-12-10T11:32:30.803669+00:00"}
 {"ts": "2026-12-20T10:20:51.407891+00:00", "error": "Cloudflare", "consecutive_blocks": 5, "backoff_hours": 1, "retry_after": "2026-12-20T11:20:51.407891+00:00"}
+{"ts": "2026-12-26T11:12:57.775754+00:00", "error": "Cloudflare", "consecutive_blocks": 6, "backoff_hours": 1, "retry_after": "2026-12-26T12:12:57.775754+00:00"}
