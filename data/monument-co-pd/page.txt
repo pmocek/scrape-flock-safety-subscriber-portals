@@ -5,7 +5,7 @@ Visit Flock
 Monument CO PD
 Transparency Portal
 
-Last updated: Fri Dec 25 2026
+Last updated: Sat Dec 26 2026
 
 Overview
 
@@ -36,7 +36,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-168,514
+167,747
 
 Number of Searches
 
@@ -54,7 +54,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-772
+790
 Policy & Trust
 
 What's Detected
