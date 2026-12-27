@@ -5,7 +5,7 @@ Visit Flock
 Clemson SC PD
 Transparency Portal
 
-Last updated: Mon Nov 09 2026
+Last updated: Sat Dec 26 2026
 
 Overview
 
@@ -36,7 +36,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-20
+38
 
 Hotlists Alerted On
 
@@ -48,16 +48,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-327
+231
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Wanted Person (Arrest Warrant/Fugitive)
+Motor Vehicle Theft/Stolen
 Hit and Run/Car Accident
 Larceny/Theft Offenses
-Assault/Battery Offenses
-Motor Vehicle Theft/Stolen
+Drugs/Narcotics
+Property Recovery (Civil Enforcement)
 
 Sharing Network Data With
 
@@ -228,13 +228,12 @@ Cheatham County TN SO
 Cheraw SC PD
 Cherokee County NC SO
 Chester County SC SO
+Chilton County AL SO
 Clayton NC PD
-Clearwater FL PD
 Clemson University SC PD
 Cobb County GA PD
 Coles County IL SO
 Columbia County GA SO
-Commerce GA PD
 Conway SC PD
 Conyers GA PD
 Cookeville TN PD
@@ -282,6 +281,7 @@ Georgetown County SC SO
 Georgia Southern University PD (GA)
 Georgia Southwestern State University Campus PD
 Glencoe AL PD
+Goodlettsville TN PD
 Gray GA PD
 Greenville County SC SO
 Greenville GA PD
@@ -324,7 +324,6 @@ Laurens County SC SO
 Laurens SC PD
 Lavonia GA PD
 Lawrence County District Attorney's Office PA
-Lawrenceville GA PD
 Lexington SC PD
 Lexington TN PD
 Licking County OH SO
@@ -385,6 +384,7 @@ Simpsonville SC PD
 South Carolina Department of Public Safety
 South Sioux City NE PD
 Southaven MS PD
+Southern Ohio Drug Task Force (OH)
 Spartanburg County SC SO
 Spartanburg SC PD
 Springfield TN PD
