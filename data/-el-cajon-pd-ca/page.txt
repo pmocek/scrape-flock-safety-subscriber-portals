@@ -5,7 +5,7 @@ Visit Flock
 El Cajon CA PD
 Transparency Portal
 
-Last updated: Sat Dec 26 2026
+Last updated: Sun Dec 27 2026
 
 Overview
 
@@ -80,13 +80,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-1,417,476
+1,419,791
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-481
+479
 
 Hotlists Alerted On
 
@@ -98,7 +98,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,579
+10,548
 
 Sharing Network Data With
 
