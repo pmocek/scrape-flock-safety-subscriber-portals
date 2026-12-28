@@ -3,10 +3,10 @@
   "agencies_in_inventory": 1058,
   "agencies_unchecked": 833,
   "ok": 5,
-  "blocked": 208,
-  "error": 12,
+  "blocked": 207,
+  "error": 13,
   "first_check": "2026-06-25T19:38:03.746729+00:00",
-  "last_check": "2026-12-28T03:27:25.350061+00:00",
+  "last_check": "2026-12-28T12:33:18.707982+00:00",
   "daily": [
     {
       "date": "2026-06-25",
@@ -577,10 +577,10 @@
     },
     {
       "date": "2026-12-28",
-      "checks": 30,
+      "checks": 60,
       "ok": 0,
-      "error": 2,
-      "blocked": 28
+      "error": 4,
+      "blocked": 56
     }
   ],
   "agencies": [
@@ -588,8 +588,8 @@
       "slug": "-adams-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T06:40:05.832575+00:00",
-      "checks_recorded": 51,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 52,
       "series": [
         {
           "date": "2026-10-13",
@@ -849,6 +849,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -856,8 +863,8 @@
       "slug": "-chelan-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T06:40:05.832575+00:00",
-      "checks_recorded": 50,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 51,
       "series": [
         {
           "date": "2026-10-13",
@@ -1117,15 +1124,22 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "-clark-county-wa-so",
-      "status": "error",
-      "detail": "http_403",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 53,
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 54,
       "series": [
         {
           "date": "2026-10-13",
@@ -1385,6 +1399,13 @@
           "ok": 0,
           "error": 1,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -1392,8 +1413,8 @@
       "slug": "-lincoln-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 52,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 53,
       "series": [
         {
           "date": "2026-10-13",
@@ -1646,6 +1667,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -1653,8 +1681,8 @@
       "slug": "-skamania-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 52,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 53,
       "series": [
         {
           "date": "2026-10-13",
@@ -1907,6 +1935,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -1914,8 +1949,8 @@
       "slug": "-spokane-co-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 47,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 48,
       "series": [
         {
           "date": "2026-10-14",
@@ -2140,6 +2175,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -2147,8 +2189,8 @@
       "slug": "-spokane-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 75,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 76,
       "series": [
         {
           "date": "2026-06-25",
@@ -2401,6 +2443,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -2408,8 +2457,8 @@
       "slug": "-the-hedges-homeowners-association-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 50,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 51,
       "series": [
         {
           "date": "2026-10-14",
@@ -2648,6 +2697,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -2655,8 +2711,8 @@
       "slug": "-tuscany-homeowners-association-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 48,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 49,
       "series": [
         {
           "date": "2026-10-14",
@@ -2888,6 +2944,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -2895,8 +2958,8 @@
       "slug": "aberdeen-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 44,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 45,
       "series": [
         {
           "date": "2026-10-14",
@@ -3128,6 +3191,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -3135,247 +3205,7 @@
       "slug": "adams-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 42,
-      "series": [
-        {
-          "date": "2026-10-14",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-15",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-16",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-17",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-18",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-19",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-20",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-21",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-23",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-25",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-26",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-30",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-03",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-05",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-06",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-09",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-10",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-14",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-16",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-20",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-25",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-27",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-28",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-11-29",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-04",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-06",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-13",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-18",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-19",
-          "checks": 2,
-          "ok": 0,
-          "error": 0,
-          "blocked": 2
-        },
-        {
-          "date": "2026-12-21",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-22",
-          "checks": 2,
-          "ok": 0,
-          "error": 0,
-          "blocked": 2
-        },
-        {
-          "date": "2026-12-23",
-          "checks": 2,
-          "ok": 0,
-          "error": 0,
-          "blocked": 2
-        },
-        {
-          "date": "2026-12-27",
-          "checks": 2,
-          "ok": 0,
-          "error": 0,
-          "blocked": 2
-        }
-      ]
-    },
-    {
-      "slug": "airway-heights-wa-pd",
-      "status": "blocked",
-      "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
       "checks_recorded": 43,
       "series": [
         {
@@ -3555,6 +3385,253 @@
         },
         {
           "date": "2026-12-06",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-13",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-18",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 2,
+          "ok": 0,
+          "error": 0,
+          "blocked": 2
+        },
+        {
+          "date": "2026-12-21",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-22",
+          "checks": 2,
+          "ok": 0,
+          "error": 0,
+          "blocked": 2
+        },
+        {
+          "date": "2026-12-23",
+          "checks": 2,
+          "ok": 0,
+          "error": 0,
+          "blocked": 2
+        },
+        {
+          "date": "2026-12-27",
+          "checks": 2,
+          "ok": 0,
+          "error": 0,
+          "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        }
+      ]
+    },
+    {
+      "slug": "airway-heights-wa-pd",
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 44,
+      "series": [
+        {
+          "date": "2026-10-14",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-15",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-16",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-17",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-18",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-19",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-20",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-21",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-23",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-25",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-26",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-30",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-03",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-05",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-06",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-09",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-10",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-14",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-16",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-20",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-25",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-27",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-11-29",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-04",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-06",
           "checks": 2,
           "ok": 1,
           "error": 1,
@@ -3608,6 +3685,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -3645,8 +3729,8 @@
       "slug": "auburn-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 61,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 62,
       "series": [
         {
           "date": "2026-06-27",
@@ -3906,6 +3990,13 @@
           "ok": 0,
           "error": 1,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -3913,8 +4004,8 @@
       "slug": "auburn-wa-pd-",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 40,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 41,
       "series": [
         {
           "date": "2026-10-14",
@@ -4146,6 +4237,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -4153,8 +4251,8 @@
       "slug": "benton-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 38,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 39,
       "series": [
         {
           "date": "2026-10-14",
@@ -4379,6 +4477,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -4386,8 +4491,8 @@
       "slug": "black-diamond-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 40,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 41,
       "series": [
         {
           "date": "2026-10-14",
@@ -4619,6 +4724,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -4626,8 +4738,8 @@
       "slug": "black-diamond-wa-pd-",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 41,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 42,
       "series": [
         {
           "date": "2026-10-14",
@@ -4873,6 +4985,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -4880,8 +4999,8 @@
       "slug": "bonney-lake-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 67,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 68,
       "series": [
         {
           "date": "2026-06-25",
@@ -5141,6 +5260,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -5148,8 +5274,8 @@
       "slug": "brewster-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 39,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 40,
       "series": [
         {
           "date": "2026-10-14",
@@ -5388,6 +5514,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -5425,8 +5558,8 @@
       "slug": "centralia-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 40,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 41,
       "series": [
         {
           "date": "2026-10-14",
@@ -5665,6 +5798,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -5672,254 +5812,7 @@
       "slug": "centralia-wa-pd-",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 38,
-      "series": [
-        {
-          "date": "2026-10-14",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-15",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-16",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-19",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-21",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-22",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-23",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-25",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-26",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-27",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-10-30",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-03",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-05",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-06",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-09",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-10",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-14",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-20",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-22",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-24",
-          "checks": 1,
-          "ok": 0,
-          "error": 1,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-25",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-11-28",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-11-29",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-04",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-06",
-          "checks": 2,
-          "ok": 2,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-07",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-10",
-          "checks": 1,
-          "ok": 1,
-          "error": 0,
-          "blocked": 0
-        },
-        {
-          "date": "2026-12-19",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-20",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-21",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-22",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-23",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-26",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        },
-        {
-          "date": "2026-12-27",
-          "checks": 1,
-          "ok": 0,
-          "error": 0,
-          "blocked": 1
-        }
-      ]
-    },
-    {
-      "slug": "chehalis-tribal-law-enforcement-wa-pd",
-      "status": "blocked",
-      "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
       "checks_recorded": 39,
       "series": [
         {
@@ -5931,6 +5824,260 @@
         },
         {
           "date": "2026-10-15",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-16",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-19",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-21",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-22",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-23",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-25",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-26",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-27",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-30",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-03",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-05",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-06",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-09",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-10",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-14",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-20",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-22",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-24",
+          "checks": 1,
+          "ok": 0,
+          "error": 1,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-25",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-11-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-11-29",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-04",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-06",
+          "checks": 2,
+          "ok": 2,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-07",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-10",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-12-19",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-20",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-21",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-22",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-23",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-26",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-27",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        }
+      ]
+    },
+    {
+      "slug": "chehalis-tribal-law-enforcement-wa-pd",
+      "status": "blocked",
+      "detail": "cloudflare",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 40,
+      "series": [
+        {
+          "date": "2026-10-14",
+          "checks": 1,
+          "ok": 1,
+          "error": 0,
+          "blocked": 0
+        },
+        {
+          "date": "2026-10-15",
           "checks": 2,
           "ok": 1,
           "error": 1,
@@ -6159,6 +6306,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -6166,8 +6320,8 @@
       "slug": "chehalis-tribal-law-enforcement-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 37,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 38,
       "series": [
         {
           "date": "2026-10-14",
@@ -6399,6 +6553,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -6406,8 +6567,8 @@
       "slug": "chehalis-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 37,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 38,
       "series": [
         {
           "date": "2026-10-14",
@@ -6635,6 +6796,13 @@
         },
         {
           "date": "2026-12-27",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
           "checks": 1,
           "ok": 0,
           "error": 0,
@@ -6646,8 +6814,8 @@
       "slug": "chelan-county-wa-so",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 38,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 39,
       "series": [
         {
           "date": "2026-10-14",
@@ -6879,6 +7047,13 @@
           "ok": 0,
           "error": 1,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -6886,8 +7061,8 @@
       "slug": "cheney-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 38,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 39,
       "series": [
         {
           "date": "2026-10-14",
@@ -7119,6 +7294,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -7126,8 +7308,8 @@
       "slug": "city-of-auburn-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 37,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 38,
       "series": [
         {
           "date": "2026-10-14",
@@ -7352,6 +7534,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
@@ -7359,8 +7548,8 @@
       "slug": "city-of-black-diamond-wa-pd",
       "status": "blocked",
       "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 38,
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 39,
       "series": [
         {
           "date": "2026-10-14",
@@ -7578,15 +7767,22 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 0,
+          "blocked": 1
         }
       ]
     },
     {
       "slug": "city-of-centralia-wa-pd",
-      "status": "blocked",
-      "detail": "cloudflare",
-      "last_checked": "2026-12-27T14:02:50.231938+00:00",
-      "checks_recorded": 34,
+      "status": "error",
+      "detail": "http_403",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 35,
       "series": [
         {
           "date": "2026-10-14",
@@ -7776,6 +7972,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 2
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 1,
+          "blocked": 0
         }
       ]
     },
@@ -51329,10 +51532,10 @@
     },
     {
       "slug": "zillah-wa-pd",
-      "status": "blocked",
-      "detail": "cloudflare",
-      "last_checked": "2026-12-27T06:40:05.832575+00:00",
-      "checks_recorded": 50,
+      "status": "error",
+      "detail": "http_403",
+      "last_checked": "2026-12-28T12:33:18.707982+00:00",
+      "checks_recorded": 51,
       "series": [
         {
           "date": "2026-10-13",
@@ -51585,6 +51788,13 @@
           "ok": 0,
           "error": 0,
           "blocked": 1
+        },
+        {
+          "date": "2026-12-28",
+          "checks": 1,
+          "ok": 0,
+          "error": 1,
+          "blocked": 0
         }
       ]
     }
