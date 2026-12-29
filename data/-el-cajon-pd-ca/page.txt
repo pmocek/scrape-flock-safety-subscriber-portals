@@ -5,7 +5,7 @@ Visit Flock
 El Cajon CA PD
 Transparency Portal
 
-Last updated: Sun Dec 27 2026
+Last updated: Mon Dec 28 2026
 
 Overview
 
@@ -16,13 +16,20 @@ Featured Success Stories
 
 Success Story
 
-On the first day of implementation, Flock Safety automated license plate reader (ALPR) cameras immediately demonstrated their value to the El Cajon Police Department with two successful apprehensions.
+On December 13, 2026, the El Cajon Police Department received a Flock ALPR alert for a vehicle reported stolen after a carjacking earlier that day.
+The vehicle generated Flock ALPR alerts at two separate intersections, helping officers locate it. Officers positioned themselves behind the vehicle and, prior to initiating a traffic stop, confirmed that the vehicle they were following matched the Flock ALPR alert and was the same vehicle reported stolen during the carjacking.
 
-On July 28, 2023, a real-time alert notified officers that a vehicle stolen during a violent robbery and carjacking in Lemon Grove on July 22 had been detected by the ALPR system. Through rapid coordination between agencies, a San Diego County Sheriff’s deputy located the vehicle within minutes and safely apprehended two suspects.
+After confirming the vehicle, officers conducted a high-risk vehicle stop. The occupants complied with officers’ commands and were safely taken into custody without incident.
 
-Later that evening, another ALPR alert identified a vehicle that had been stolen during a commercial burglary in Winterhaven, California (Imperial County) on July 26. An El Cajon Police officer quickly located the occupied vehicle in a gas station parking lot and arrested the suspect without incident.
+The Flock ALPR system provided officers with timely information that helped them locate the reported stolen vehicle, confirm its identity, and coordinate a safe enforcement response.
 
-These two incidents on day one highlight how real-time ALPR technology can quickly connect crimes across jurisdictions and help officers safely and efficiently locate stolen vehicles and suspects.
+Success Story
+
+On November 27, 2026, a victim reported that she was riding in the suspect’s truck when the two became involved in an argument. As the victim attempted to exit the vehicle, the suspect suddenly accelerated, causing her to fall from the truck. The victim sustained severe injuries, including fractures to her spine and femur.
+
+During a subsequent investigation, a police corporal used the city’s Flock Safety automated license plate reader system to locate the suspect’s vehicle in a parking lot within the city. When the suspect approached the vehicle, he was taken into custody without incident.
+
+During a search, officers located approximately half an ounce of a substance believed to be methamphetamine on the suspect. The suspect was arrested on assault with a deadly weapon and drug-related charges and subsequently booked into jail.
 
 Success Story
 
@@ -56,12 +63,13 @@ One suspect was later taken into custody by the Chula Vista Police Department on
 
 Success Story
 
-On December 13, 2026, the El Cajon Police Department received a Flock ALPR alert for a vehicle reported stolen after a carjacking earlier that day.
-The vehicle generated Flock ALPR alerts at two separate intersections, helping officers locate it. Officers positioned themselves behind the vehicle and, prior to initiating a traffic stop, confirmed that the vehicle they were following matched the Flock ALPR alert and was the same vehicle reported stolen during the carjacking.
+On the first day of implementation, Flock Safety automated license plate reader (ALPR) cameras immediately demonstrated their value to the El Cajon Police Department with two successful apprehensions.
 
-After confirming the vehicle, officers conducted a high-risk vehicle stop. The occupants complied with officers’ commands and were safely taken into custody without incident.
+On July 28, 2023, a real-time alert notified officers that a vehicle stolen during a violent robbery and carjacking in Lemon Grove on July 22 had been detected by the ALPR system. Through rapid coordination between agencies, a San Diego County Sheriff’s deputy located the vehicle within minutes and safely apprehended two suspects.
 
-The Flock ALPR system provided officers with timely information that helped them locate the reported stolen vehicle, confirm its identity, and coordinate a safe enforcement response.
+Later that evening, another ALPR alert identified a vehicle that had been stolen during a commercial burglary in Winterhaven, California (Imperial County) on July 26. An El Cajon Police officer quickly located the occupied vehicle in a gas station parking lot and arrested the suspect without incident.
+
+These two incidents on day one highlight how real-time ALPR technology can quickly connect crimes across jurisdictions and help officers safely and efficiently locate stolen vehicles and suspects.
 Data & Usage Summary
 
 Data Retention
@@ -80,13 +88,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-1,419,791
+1,416,430
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-479
+482
 
 Hotlists Alerted On
 
@@ -98,7 +106,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,548
+10,489
 
 Sharing Network Data With
 
