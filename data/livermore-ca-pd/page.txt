@@ -5,7 +5,7 @@ Visit Flock
 Livermore CA PD
 Transparency Portal
 
-Last updated: Mon Dec 28 2026
+Last updated: Tue Dec 29 2026
 
 Overview
 
@@ -17,11 +17,11 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-3,918 alerts
+3,895 alerts
 California SVS - Stolen Plate
-3,865
+3,843
 California SVS - Stolen Vehicle
-41
+40
 California SVS - Felony Vehicles
 12
 
@@ -41,13 +41,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,844,985
+1,832,658
 
 Livermore PD searches in the last 30 days
 
 Total user search sessions over the last 30 days.
 
-362
+383
 
 Hotlists Alerted On
 
@@ -59,16 +59,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,999
+10,818
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
 Motor Vehicle Theft/Stolen
+Burglary/Breaking & Entering
 Sex Offenses
 Stolen Property Offenses
-Burglary/Breaking & Entering
 
 Sharing Network Data With
 
