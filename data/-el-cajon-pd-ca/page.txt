@@ -5,7 +5,7 @@ Visit Flock
 El Cajon CA PD
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Fri Jan 01 2027
 
 Overview
 
@@ -88,13 +88,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-1,418,959
+1,419,162
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-493
+483
 
 Hotlists Alerted On
 
@@ -106,7 +106,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-10,473
+10,571
 
 Sharing Network Data With
 
@@ -132,7 +132,6 @@ Anoka County MN SO
 Antioch CA PD
 Arcadia CA PD
 Arizona Department of Public Safety
-Arizona Department of Public Safety [Inactive]
 Arlington PD (WA)
 Atwater CA PD
 Auburn CA PD
@@ -228,7 +227,6 @@ Claremont CA PD
 Clarksville IN PD
 Clarksville VA PD
 Clearlake CA PD
-Cleveland OH Division of Police
 Clinton Township NJ PD
 Cloud County KS SO
 Cloverdale CA PD
