@@ -5,7 +5,7 @@ Visit Flock
 Livingston County IL SO
 Transparency Portal
 
-Last updated: Mon Dec 28 2026
+Last updated: Fri Jan 01 2027
 
 Overview
 
@@ -61,11 +61,11 @@ Camera Alert Activity
 
 Camera alerts by source and topic over the last 30 days.
 
-969 alerts
+947 alerts
 IL SOS - Suspended
-915
+886
 Illinois Leads - Stolen Plate
-41
+48
 NCIC - Sex Offender
 10
 IL SOS - Revoked
@@ -93,7 +93,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-45
+37
 
 Hotlists Alerted On
 
@@ -105,16 +105,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-2,196
+2,082
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Assault/Battery Offenses (Domestic)
 Traffic Infraction
+Assault/Battery Offenses (Domestic)
 Larceny/Theft Offenses
 Sex Offenses
-Homicide/Death Investigation
+Animal Offenses (cruelty/neglect)
 
 Sharing Network Data With
 
@@ -358,7 +358,6 @@ Clayton MO PD
 Clearwater FL PD
 Clermont County SO - OH
 Cleveland Heights OH PD
-Cleveland OH Division of Police
 Clinton County SO - OH
 Clinton SC PD
 Clinton TN PD
@@ -862,7 +861,6 @@ Lake Geneva WI PD
 Lake In The Hills IL PD
 Lake Villa IL PD
 Lake Wales FL PD
-Lake Zurich IL PD
 Lakeland FL PD
 Lakemore OH PD
 Lakeville MN PD
@@ -1237,7 +1235,6 @@ Perrysburg Twp OH PD
 Peru IL PD
 Petersburg IL PD
 Piatt County IL Sheriff
-Pike County IL SO
 Pine Hill AL PD
 Pinecrest FL PD
 Pinellas Park FL PD
@@ -1695,7 +1692,6 @@ Receiving Network Data From
 Organizations sharing their data with Livingston County IL SO.
 
 Germantown OH PD
-IN - West Baden Springs PD
 [Federal] Indiana Dunes National Park IN PD
 [Federal] Tennessee Valley Authority Police
 [Federal] Wright Patterson OH Air Force Base
@@ -1750,7 +1746,6 @@ Barrington IL PD
 Barron County WI SO
 Barry County SO MO
 Bartholomew County IN SO
-Bartlett IL PD
 Bartlett TN PD
 Bartonville IL PD
 Batavia OH PD
@@ -2190,6 +2185,7 @@ Illinois Attorney General
 Illinois Department of Natural Resources
 Illinois State Police
 IN - Angola PD
+IN - West Baden Springs PD
 Independence KS PD
 Indian Head Park IL PD
 Indian Hill OH PD
@@ -2252,7 +2248,6 @@ Kingston TN PD
 Knox County IL SO
 Knox County SO NE
 Knox County TN SO
-Knoxville TN PD [Inactive]
 Kokomo IN PD
 KU Medical Center KS PD
 La Grange IL PD
@@ -2270,7 +2265,6 @@ Lake Forest IL PD
 Lake In The Hills IL PD
 Lake Station IN PD
 Lake Villa IL PD
-Lake Zurich IL PD
 Lakemore OH PD
 Lakeway TX PD
 Lakewood IL PD
@@ -2339,7 +2333,6 @@ Macon County IL SO
 Madison AL PD
 Madison County AL SO
 Madison County IN SO
-Madison Heights MI PD
 Madisonville KY PD
 Maggie Valley NC PD
 Mahomet IL PD
@@ -2408,6 +2401,7 @@ Midlothian IL PD
 Milan IL PD
 Milan MI PD
 Milan TN PD
+Millcreek Twp PA PD
 Milltown IN PD
 Milton IN PD
 Mineral Area Drug Task Force MO
@@ -2578,7 +2572,6 @@ Petersburg IL PD
 Piatt County IL Sheriff
 Pierce Township OH PD
 Pigeon Forge TN PD
-Pike County IL SO
 Pine Bluff AR PD
 Piperton TN PD
 Pittsboro IN PD
